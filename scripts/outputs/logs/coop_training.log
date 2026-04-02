@@ -1,0 +1,184 @@
+2025-12-27 23:27:51,134 - coop_training - INFO - ============================================================
+2025-12-27 23:27:51,134 - coop_training - INFO - CoOp Training with Safety Features
+2025-12-27 23:27:51,134 - coop_training - INFO - ============================================================
+2025-12-27 23:27:51,134 - coop_training - INFO - Device: cuda
+2025-12-27 23:27:51,134 - coop_training - INFO - Model: ViT-B/32
+2025-12-27 23:27:51,134 - coop_training - INFO - Context length: 8
+2025-12-27 23:27:51,134 - coop_training - INFO - Learning rate: 0.0001
+2025-12-27 23:27:51,134 - coop_training - INFO - Epochs: 20
+2025-12-27 23:27:51,134 - coop_training - INFO - Batch size: 32
+2025-12-27 23:27:51,135 - coop_training - INFO - Gradient clipping: 0.5
+2025-12-27 23:27:57,718 - coop_training - INFO - WandB initialized
+2025-12-27 23:27:57,718 - coop_training - INFO - 
+Creating dataloaders...
+2025-12-27 23:44:20,750 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,750 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,750 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,750 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,751 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,751 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,751 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,751 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,755 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,756 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,758 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,759 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,759 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,759 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,762 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,762 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,763 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,764 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,764 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,766 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,770 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,770 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,770 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,770 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,771 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,771 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,771 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,771 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,771 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,772 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,772 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,772 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,772 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,772 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,773 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,773 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,773 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,773 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,774 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,774 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,774 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,774 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,775 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,775 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,775 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,775 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,776 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,776 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,776 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,776 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,785 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,785 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,786 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,786 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,786 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,786 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,786 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,786 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,786 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,786 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,791 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,791 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,791 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,791 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,792 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,792 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,792 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,792 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,792 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,792 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,792 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,793 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,793 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,793 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,802 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,802 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,802 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,802 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,803 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,803 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,803 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,803 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,803 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,804 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,804 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,804 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,804 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,804 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,804 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,804 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,805 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,808 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,808 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,809 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,809 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,809 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,809 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,809 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,809 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,810 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,810 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,810 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,810 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,810 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,810 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,810 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,811 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,811 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,811 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,811 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,811 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,811 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,865 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,869 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,869 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,869 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,869 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,870 - asyncio - WARNING - socket.send() raised exception.
+2025-12-27 23:44:20,870 - asyncio - WARNING - socket.send() raised exception.
+[2026-03-21 16:20:01] [coop_training] [INFO] ============================================================
+[2026-03-21 16:20:01] [coop_training] [INFO] CoOp Training
+[2026-03-21 16:20:01] [coop_training] [INFO] ============================================================
+[2026-03-21 16:20:01] [coop_training] [INFO] Device: cuda
+[2026-03-21 16:20:01] [coop_training] [INFO] Model: ViT-B/32
+[2026-03-21 16:20:01] [coop_training] [INFO] Context length: 4
+[2026-03-21 16:20:01] [coop_training] [INFO] Learning rate: 0.002
+[2026-03-21 16:20:01] [coop_training] [INFO] Epochs: 100
+[2026-03-21 16:20:01] [coop_training] [INFO] Batch size: 32
+[2026-03-21 16:20:01] [coop_training] [INFO] Resume training: True
+[2026-03-21 16:20:01] [coop_training] [INFO] WandB disabled in config
+[2026-03-21 16:20:01] [coop_training] [INFO] 
+Loading datasets...
+[2026-03-21 16:20:48] [coop_training] [INFO] ============================================================
+[2026-03-21 16:20:48] [coop_training] [INFO] CoOp Training
+[2026-03-21 16:20:48] [coop_training] [INFO] ============================================================
+[2026-03-21 16:20:48] [coop_training] [INFO] Device: cuda
+[2026-03-21 16:20:48] [coop_training] [INFO] Model: ViT-B/32
+[2026-03-21 16:20:48] [coop_training] [INFO] Context length: 4
+[2026-03-21 16:20:48] [coop_training] [INFO] Learning rate: 0.002
+[2026-03-21 16:20:48] [coop_training] [INFO] Epochs: 100
+[2026-03-21 16:20:48] [coop_training] [INFO] Batch size: 32
+[2026-03-21 16:20:48] [coop_training] [INFO] Resume training: True
+[2026-03-21 16:20:48] [coop_training] [INFO] WandB disabled in config
+[2026-03-21 16:20:48] [coop_training] [INFO] 
+Loading datasets...
+[2026-03-21 16:21:53] [coop_training] [INFO] ============================================================
+[2026-03-21 16:21:53] [coop_training] [INFO] CoOp Training
+[2026-03-21 16:21:53] [coop_training] [INFO] ============================================================
+[2026-03-21 16:21:53] [coop_training] [INFO] Device: cuda
+[2026-03-21 16:21:53] [coop_training] [INFO] Model: ViT-B/32
+[2026-03-21 16:21:53] [coop_training] [INFO] Context length: 4
+[2026-03-21 16:21:53] [coop_training] [INFO] Learning rate: 0.002
+[2026-03-21 16:21:53] [coop_training] [INFO] Epochs: 100
+[2026-03-21 16:21:53] [coop_training] [INFO] Batch size: 32
+[2026-03-21 16:21:53] [coop_training] [INFO] Resume training: True
+[2026-03-21 16:21:53] [coop_training] [INFO] WandB disabled in config
+[2026-03-21 16:21:53] [coop_training] [INFO] 
+Loading datasets...
+[2026-03-21 16:24:22] [coop_training] [INFO] ============================================================
+[2026-03-21 16:24:22] [coop_training] [INFO] CoOp Training
+[2026-03-21 16:24:22] [coop_training] [INFO] ============================================================
+[2026-03-21 16:24:22] [coop_training] [INFO] Device: cuda
+[2026-03-21 16:24:22] [coop_training] [INFO] Model: ViT-B/32
+[2026-03-21 16:24:22] [coop_training] [INFO] Context length: 4
+[2026-03-21 16:24:22] [coop_training] [INFO] Learning rate: 0.002
+[2026-03-21 16:24:22] [coop_training] [INFO] Epochs: 100
+[2026-03-21 16:24:22] [coop_training] [INFO] Batch size: 32
+[2026-03-21 16:24:22] [coop_training] [INFO] Resume training: True
+[2026-03-21 16:24:22] [coop_training] [INFO] WandB disabled in config
+[2026-03-21 16:24:22] [coop_training] [INFO] 
+Loading datasets...

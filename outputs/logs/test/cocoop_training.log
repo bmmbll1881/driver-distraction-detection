@@ -1,0 +1,766 @@
+[2025-12-26 17:52:06] [cocoop_training] [INFO] ============================================================
+[2025-12-26 17:52:06] [cocoop_training] [INFO] CoCoOp Training
+[2025-12-26 17:52:06] [cocoop_training] [INFO] ============================================================
+[2025-12-26 17:52:06] [cocoop_training] [INFO] Device: cuda
+[2025-12-26 17:52:06] [cocoop_training] [INFO] Model: ViT-B/32
+[2025-12-26 17:52:06] [cocoop_training] [INFO] Context length: 4
+[2025-12-26 17:52:06] [cocoop_training] [INFO] Meta-Net hidden dim: 128
+[2025-12-26 17:52:06] [cocoop_training] [INFO] Learning rate: 0.001
+[2025-12-26 17:52:06] [cocoop_training] [INFO] Epochs: 100
+[2025-12-26 17:52:06] [cocoop_training] [INFO] Batch size: 32
+[2025-12-26 17:52:09] [cocoop_training] [INFO] WandB initialized in offline mode
+[2025-12-26 17:52:09] [cocoop_training] [INFO] 
+Loading datasets...
+[2025-12-26 17:52:09] [cocoop_training] [INFO] Training samples: 100
+[2025-12-26 17:52:09] [cocoop_training] [INFO] Validation samples: 50
+[2025-12-26 17:52:09] [cocoop_training] [INFO] 
+Creating CoCoOp model...
+[2025-12-26 17:52:11] [cocoop_training] [INFO] 
+Starting training...
+[2025-12-26 17:52:11] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 17:52:11] [cocoop_training] [INFO] Epoch 1/100
+[2025-12-26 17:52:11] [cocoop_training] [INFO] ============================================================
+[2025-12-26 17:56:22] [cocoop_training] [INFO] ============================================================
+[2025-12-26 17:56:22] [cocoop_training] [INFO] CoCoOp Training
+[2025-12-26 17:56:22] [cocoop_training] [INFO] ============================================================
+[2025-12-26 17:56:22] [cocoop_training] [INFO] Device: cuda
+[2025-12-26 17:56:22] [cocoop_training] [INFO] Model: ViT-B/32
+[2025-12-26 17:56:22] [cocoop_training] [INFO] Context length: 4
+[2025-12-26 17:56:22] [cocoop_training] [INFO] Meta-Net hidden dim: 128
+[2025-12-26 17:56:22] [cocoop_training] [INFO] Learning rate: 0.001
+[2025-12-26 17:56:22] [cocoop_training] [INFO] Epochs: 100
+[2025-12-26 17:56:22] [cocoop_training] [INFO] Batch size: 32
+[2025-12-26 17:56:25] [cocoop_training] [INFO] WandB initialized in offline mode
+[2025-12-26 17:56:25] [cocoop_training] [INFO] 
+Loading datasets...
+[2025-12-26 17:56:25] [cocoop_training] [INFO] Training samples: 100
+[2025-12-26 17:56:25] [cocoop_training] [INFO] Validation samples: 50
+[2025-12-26 17:56:25] [cocoop_training] [INFO] 
+Creating CoCoOp model...
+[2025-12-26 17:56:27] [cocoop_training] [INFO] 
+Starting training...
+[2025-12-26 17:56:27] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 17:56:27] [cocoop_training] [INFO] Epoch 1/100
+[2025-12-26 17:56:27] [cocoop_training] [INFO] ============================================================
+[2025-12-26 18:55:55] [cocoop_training] [INFO] ============================================================
+[2025-12-26 18:55:55] [cocoop_training] [INFO] CoCoOp Training
+[2025-12-26 18:55:55] [cocoop_training] [INFO] ============================================================
+[2025-12-26 18:55:55] [cocoop_training] [INFO] Device: cuda
+[2025-12-26 18:55:55] [cocoop_training] [INFO] Model: ViT-B/32
+[2025-12-26 18:55:55] [cocoop_training] [INFO] Context length: 4
+[2025-12-26 18:55:55] [cocoop_training] [INFO] Meta-Net hidden dim: 128
+[2025-12-26 18:55:55] [cocoop_training] [INFO] Learning rate: 0.001
+[2025-12-26 18:55:55] [cocoop_training] [INFO] Epochs: 100
+[2025-12-26 18:55:55] [cocoop_training] [INFO] Batch size: 32
+[2025-12-26 18:55:58] [cocoop_training] [INFO] WandB initialized in offline mode
+[2025-12-26 18:55:58] [cocoop_training] [INFO] 
+Loading datasets...
+[2025-12-26 18:55:58] [cocoop_training] [INFO] Training samples: 100
+[2025-12-26 18:55:58] [cocoop_training] [INFO] Validation samples: 50
+[2025-12-26 18:55:58] [cocoop_training] [INFO] 
+Creating CoCoOp model...
+[2025-12-26 18:56:00] [cocoop_training] [INFO] 
+Starting training...
+[2025-12-26 18:56:00] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 18:56:00] [cocoop_training] [INFO] Epoch 1/100
+[2025-12-26 18:56:00] [cocoop_training] [INFO] ============================================================
+[2025-12-26 18:57:41] [cocoop_training] [INFO] ============================================================
+[2025-12-26 18:57:41] [cocoop_training] [INFO] CoCoOp Training
+[2025-12-26 18:57:41] [cocoop_training] [INFO] ============================================================
+[2025-12-26 18:57:41] [cocoop_training] [INFO] Device: cuda
+[2025-12-26 18:57:41] [cocoop_training] [INFO] Model: ViT-B/32
+[2025-12-26 18:57:41] [cocoop_training] [INFO] Context length: 4
+[2025-12-26 18:57:41] [cocoop_training] [INFO] Meta-Net hidden dim: 128
+[2025-12-26 18:57:41] [cocoop_training] [INFO] Learning rate: 0.001
+[2025-12-26 18:57:41] [cocoop_training] [INFO] Epochs: 100
+[2025-12-26 18:57:41] [cocoop_training] [INFO] Batch size: 32
+[2025-12-26 18:57:44] [cocoop_training] [INFO] WandB initialized in offline mode
+[2025-12-26 18:57:44] [cocoop_training] [INFO] 
+Loading datasets...
+[2025-12-26 18:57:44] [cocoop_training] [INFO] Training samples: 100
+[2025-12-26 18:57:44] [cocoop_training] [INFO] Validation samples: 50
+[2025-12-26 18:57:44] [cocoop_training] [INFO] 
+Creating CoCoOp model...
+[2025-12-26 18:57:45] [cocoop_training] [INFO] 
+Starting training...
+[2025-12-26 18:57:45] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 18:57:45] [cocoop_training] [INFO] Epoch 1/100
+[2025-12-26 18:57:45] [cocoop_training] [INFO] ============================================================
+[2025-12-26 19:02:02] [cocoop_training] [INFO] ============================================================
+[2025-12-26 19:02:02] [cocoop_training] [INFO] CoCoOp Training
+[2025-12-26 19:02:02] [cocoop_training] [INFO] ============================================================
+[2025-12-26 19:02:02] [cocoop_training] [INFO] Device: cuda
+[2025-12-26 19:02:02] [cocoop_training] [INFO] Model: ViT-B/32
+[2025-12-26 19:02:02] [cocoop_training] [INFO] Context length: 4
+[2025-12-26 19:02:02] [cocoop_training] [INFO] Meta-Net hidden dim: 128
+[2025-12-26 19:02:02] [cocoop_training] [INFO] Learning rate: 0.001
+[2025-12-26 19:02:02] [cocoop_training] [INFO] Epochs: 100
+[2025-12-26 19:02:02] [cocoop_training] [INFO] Batch size: 32
+[2025-12-26 19:02:05] [cocoop_training] [INFO] WandB initialized in offline mode
+[2025-12-26 19:02:05] [cocoop_training] [INFO] 
+Loading datasets...
+[2025-12-26 19:02:05] [cocoop_training] [INFO] Training samples: 100
+[2025-12-26 19:02:05] [cocoop_training] [INFO] Validation samples: 50
+[2025-12-26 19:02:05] [cocoop_training] [INFO] 
+Creating CoCoOp model...
+[2025-12-26 19:02:07] [cocoop_training] [INFO] 
+Starting training...
+[2025-12-26 19:02:07] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 19:02:07] [cocoop_training] [INFO] Epoch 1/100
+[2025-12-26 19:02:07] [cocoop_training] [INFO] ============================================================
+[2025-12-26 19:07:20] [cocoop_training] [INFO] ============================================================
+[2025-12-26 19:07:20] [cocoop_training] [INFO] CoCoOp Training
+[2025-12-26 19:07:20] [cocoop_training] [INFO] ============================================================
+[2025-12-26 19:07:20] [cocoop_training] [INFO] Device: cuda
+[2025-12-26 19:07:20] [cocoop_training] [INFO] Model: ViT-B/32
+[2025-12-26 19:07:20] [cocoop_training] [INFO] Context length: 4
+[2025-12-26 19:07:20] [cocoop_training] [INFO] Meta-Net hidden dim: 128
+[2025-12-26 19:07:20] [cocoop_training] [INFO] Learning rate: 0.001
+[2025-12-26 19:07:20] [cocoop_training] [INFO] Epochs: 100
+[2025-12-26 19:07:20] [cocoop_training] [INFO] Batch size: 32
+[2025-12-26 19:07:23] [cocoop_training] [INFO] WandB initialized in offline mode
+[2025-12-26 19:07:23] [cocoop_training] [INFO] 
+Loading datasets...
+[2025-12-26 19:07:23] [cocoop_training] [INFO] Training samples: 100
+[2025-12-26 19:07:23] [cocoop_training] [INFO] Validation samples: 50
+[2025-12-26 19:07:23] [cocoop_training] [INFO] 
+Creating CoCoOp model...
+[2025-12-26 19:07:25] [cocoop_training] [INFO] 
+Starting training...
+[2025-12-26 19:07:25] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 19:07:25] [cocoop_training] [INFO] Epoch 1/100
+[2025-12-26 19:07:25] [cocoop_training] [INFO] ============================================================
+[2025-12-26 19:07:58] [cocoop_training] [INFO] ============================================================
+[2025-12-26 19:07:58] [cocoop_training] [INFO] CoCoOp Training
+[2025-12-26 19:07:58] [cocoop_training] [INFO] ============================================================
+[2025-12-26 19:07:58] [cocoop_training] [INFO] Device: cuda
+[2025-12-26 19:07:58] [cocoop_training] [INFO] Model: ViT-B/32
+[2025-12-26 19:07:58] [cocoop_training] [INFO] Context length: 4
+[2025-12-26 19:07:58] [cocoop_training] [INFO] Meta-Net hidden dim: 128
+[2025-12-26 19:07:58] [cocoop_training] [INFO] Learning rate: 0.001
+[2025-12-26 19:07:58] [cocoop_training] [INFO] Epochs: 100
+[2025-12-26 19:07:58] [cocoop_training] [INFO] Batch size: 32
+[2025-12-26 19:08:01] [cocoop_training] [INFO] WandB initialized in offline mode
+[2025-12-26 19:08:01] [cocoop_training] [INFO] 
+Loading datasets...
+[2025-12-26 19:08:01] [cocoop_training] [INFO] Training samples: 100
+[2025-12-26 19:08:01] [cocoop_training] [INFO] Validation samples: 50
+[2025-12-26 19:08:01] [cocoop_training] [INFO] 
+Creating CoCoOp model...
+[2025-12-26 19:08:03] [cocoop_training] [INFO] 
+Starting training...
+[2025-12-26 19:08:03] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 19:08:03] [cocoop_training] [INFO] Epoch 1/100
+[2025-12-26 19:08:03] [cocoop_training] [INFO] ============================================================
+[2025-12-26 19:17:40] [cocoop_training] [INFO] ============================================================
+[2025-12-26 19:17:40] [cocoop_training] [INFO] CoCoOp Training
+[2025-12-26 19:17:40] [cocoop_training] [INFO] ============================================================
+[2025-12-26 19:17:40] [cocoop_training] [INFO] Device: cuda
+[2025-12-26 19:17:40] [cocoop_training] [INFO] Model: ViT-B/32
+[2025-12-26 19:17:40] [cocoop_training] [INFO] Context length: 4
+[2025-12-26 19:17:40] [cocoop_training] [INFO] Meta-Net hidden dim: 128
+[2025-12-26 19:17:40] [cocoop_training] [INFO] Learning rate: 0.001
+[2025-12-26 19:17:40] [cocoop_training] [INFO] Epochs: 100
+[2025-12-26 19:17:40] [cocoop_training] [INFO] Batch size: 32
+[2025-12-26 19:22:04] [cocoop_training] [INFO] ============================================================
+[2025-12-26 19:22:04] [cocoop_training] [INFO] CoCoOp Training
+[2025-12-26 19:22:04] [cocoop_training] [INFO] ============================================================
+[2025-12-26 19:22:04] [cocoop_training] [INFO] Device: cuda
+[2025-12-26 19:22:04] [cocoop_training] [INFO] Model: ViT-B/32
+[2025-12-26 19:22:04] [cocoop_training] [INFO] Context length: 4
+[2025-12-26 19:22:04] [cocoop_training] [INFO] Meta-Net hidden dim: 128
+[2025-12-26 19:22:04] [cocoop_training] [INFO] Learning rate: 0.001
+[2025-12-26 19:22:04] [cocoop_training] [INFO] Epochs: 100
+[2025-12-26 19:22:04] [cocoop_training] [INFO] Batch size: 32
+[2025-12-26 19:22:07] [cocoop_training] [INFO] WandB initialized in offline mode
+[2025-12-26 19:22:07] [cocoop_training] [INFO] 
+Loading datasets...
+[2025-12-26 19:22:07] [cocoop_training] [INFO] Training samples: 100
+[2025-12-26 19:22:07] [cocoop_training] [INFO] Validation samples: 50
+[2025-12-26 19:22:07] [cocoop_training] [INFO] 
+Creating CoCoOp model...
+[2025-12-26 19:22:09] [cocoop_training] [INFO] 
+Starting training...
+[2025-12-26 19:22:09] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 19:22:09] [cocoop_training] [INFO] Epoch 1/100
+[2025-12-26 19:22:09] [cocoop_training] [INFO] ============================================================
+[2025-12-26 19:26:09] [cocoop_training] [INFO] ============================================================
+[2025-12-26 19:26:09] [cocoop_training] [INFO] CoCoOp Training
+[2025-12-26 19:26:09] [cocoop_training] [INFO] ============================================================
+[2025-12-26 19:26:09] [cocoop_training] [INFO] Device: cuda
+[2025-12-26 19:26:09] [cocoop_training] [INFO] Model: ViT-B/32
+[2025-12-26 19:26:09] [cocoop_training] [INFO] Context length: 4
+[2025-12-26 19:26:09] [cocoop_training] [INFO] Meta-Net hidden dim: 128
+[2025-12-26 19:26:09] [cocoop_training] [INFO] Learning rate: 0.001
+[2025-12-26 19:26:09] [cocoop_training] [INFO] Epochs: 100
+[2025-12-26 19:26:09] [cocoop_training] [INFO] Batch size: 32
+[2025-12-26 19:26:12] [cocoop_training] [INFO] WandB initialized in offline mode
+[2025-12-26 19:26:12] [cocoop_training] [INFO] 
+Loading datasets...
+[2025-12-26 19:26:12] [cocoop_training] [INFO] Training samples: 100
+[2025-12-26 19:26:12] [cocoop_training] [INFO] Validation samples: 50
+[2025-12-26 19:26:12] [cocoop_training] [INFO] 
+Creating CoCoOp model...
+[2025-12-26 19:26:14] [cocoop_training] [INFO] 
+Starting training...
+[2025-12-26 19:26:14] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 19:26:14] [cocoop_training] [INFO] Epoch 1/100
+[2025-12-26 19:26:14] [cocoop_training] [INFO] ============================================================
+[2025-12-26 19:28:50] [cocoop_training] [INFO] ============================================================
+[2025-12-26 19:28:50] [cocoop_training] [INFO] CoCoOp Training
+[2025-12-26 19:28:50] [cocoop_training] [INFO] ============================================================
+[2025-12-26 19:28:50] [cocoop_training] [INFO] Device: cuda
+[2025-12-26 19:28:50] [cocoop_training] [INFO] Model: ViT-B/32
+[2025-12-26 19:28:50] [cocoop_training] [INFO] Context length: 4
+[2025-12-26 19:28:50] [cocoop_training] [INFO] Meta-Net hidden dim: 128
+[2025-12-26 19:28:50] [cocoop_training] [INFO] Learning rate: 0.001
+[2025-12-26 19:28:50] [cocoop_training] [INFO] Epochs: 100
+[2025-12-26 19:28:50] [cocoop_training] [INFO] Batch size: 32
+[2025-12-26 19:28:53] [cocoop_training] [INFO] WandB initialized in offline mode
+[2025-12-26 19:28:53] [cocoop_training] [INFO] 
+Loading datasets...
+[2025-12-26 19:28:53] [cocoop_training] [INFO] Training samples: 100
+[2025-12-26 19:28:53] [cocoop_training] [INFO] Validation samples: 50
+[2025-12-26 19:28:53] [cocoop_training] [INFO] 
+Creating CoCoOp model...
+[2025-12-26 19:28:55] [cocoop_training] [INFO] 
+Starting training...
+[2025-12-26 19:28:55] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 19:28:55] [cocoop_training] [INFO] Epoch 1/100
+[2025-12-26 19:28:55] [cocoop_training] [INFO] ============================================================
+[2025-12-26 19:29:26] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 10.42%
+[2025-12-26 19:29:26] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 19:29:26] [cocoop_training] [INFO] Epoch 2/100
+[2025-12-26 19:29:26] [cocoop_training] [INFO] ============================================================
+[2025-12-26 19:30:00] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 10.42%
+[2025-12-26 19:30:00] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 19:30:00] [cocoop_training] [INFO] Epoch 3/100
+[2025-12-26 19:30:00] [cocoop_training] [INFO] ============================================================
+[2025-12-26 19:30:31] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 9.38%
+[2025-12-26 19:30:31] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 19:30:31] [cocoop_training] [INFO] Epoch 4/100
+[2025-12-26 19:30:31] [cocoop_training] [INFO] ============================================================
+[2025-12-26 19:31:04] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 10.42%
+[2025-12-26 19:31:04] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 19:31:04] [cocoop_training] [INFO] Epoch 5/100
+[2025-12-26 19:31:04] [cocoop_training] [INFO] ============================================================
+[2025-12-26 19:31:36] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 10.42%
+[2025-12-26 19:32:08] [cocoop_training] [INFO] Val Loss: 2.3027, Val Acc: 10.00%
+[2025-12-26 19:32:09] [cocoop_training] [INFO] New best model saved! Accuracy: 10.00%
+[2025-12-26 19:32:09] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 19:32:09] [cocoop_training] [INFO] Epoch 6/100
+[2025-12-26 19:32:09] [cocoop_training] [INFO] ============================================================
+[2025-12-26 19:32:42] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 9.38%
+[2025-12-26 19:32:42] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 19:32:42] [cocoop_training] [INFO] Epoch 7/100
+[2025-12-26 19:32:42] [cocoop_training] [INFO] ============================================================
+[2025-12-26 19:33:19] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 10.42%
+[2025-12-26 19:33:19] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 19:33:19] [cocoop_training] [INFO] Epoch 8/100
+[2025-12-26 19:33:19] [cocoop_training] [INFO] ============================================================
+[2025-12-26 19:33:57] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 9.38%
+[2025-12-26 19:33:57] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 19:33:57] [cocoop_training] [INFO] Epoch 9/100
+[2025-12-26 19:33:57] [cocoop_training] [INFO] ============================================================
+[2025-12-26 19:34:30] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 10.42%
+[2025-12-26 19:34:30] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 19:34:30] [cocoop_training] [INFO] Epoch 10/100
+[2025-12-26 19:34:30] [cocoop_training] [INFO] ============================================================
+[2025-12-26 19:35:07] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 10.42%
+[2025-12-26 19:35:40] [cocoop_training] [INFO] Val Loss: 2.3027, Val Acc: 10.00%
+[2025-12-26 19:35:40] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 19:35:40] [cocoop_training] [INFO] Epoch 11/100
+[2025-12-26 19:35:40] [cocoop_training] [INFO] ============================================================
+[2025-12-26 19:36:10] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 10.42%
+[2025-12-26 19:36:10] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 19:36:10] [cocoop_training] [INFO] Epoch 12/100
+[2025-12-26 19:36:10] [cocoop_training] [INFO] ============================================================
+[2025-12-26 19:36:41] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 9.38%
+[2025-12-26 19:36:41] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 19:36:41] [cocoop_training] [INFO] Epoch 13/100
+[2025-12-26 19:36:41] [cocoop_training] [INFO] ============================================================
+[2025-12-26 19:37:12] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 9.38%
+[2025-12-26 19:37:12] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 19:37:12] [cocoop_training] [INFO] Epoch 14/100
+[2025-12-26 19:37:12] [cocoop_training] [INFO] ============================================================
+[2025-12-26 19:37:43] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 9.38%
+[2025-12-26 19:37:43] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 19:37:43] [cocoop_training] [INFO] Epoch 15/100
+[2025-12-26 19:37:43] [cocoop_training] [INFO] ============================================================
+[2025-12-26 19:38:15] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 10.42%
+[2025-12-26 19:38:48] [cocoop_training] [INFO] Val Loss: 2.3027, Val Acc: 10.00%
+[2025-12-26 19:38:48] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 19:38:48] [cocoop_training] [INFO] Epoch 16/100
+[2025-12-26 19:38:48] [cocoop_training] [INFO] ============================================================
+[2025-12-26 19:39:25] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 10.42%
+[2025-12-26 19:39:25] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 19:39:25] [cocoop_training] [INFO] Epoch 17/100
+[2025-12-26 19:39:25] [cocoop_training] [INFO] ============================================================
+[2025-12-26 19:40:00] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 10.42%
+[2025-12-26 19:40:00] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 19:40:00] [cocoop_training] [INFO] Epoch 18/100
+[2025-12-26 19:40:00] [cocoop_training] [INFO] ============================================================
+[2025-12-26 19:40:38] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 9.38%
+[2025-12-26 19:40:38] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 19:40:38] [cocoop_training] [INFO] Epoch 19/100
+[2025-12-26 19:40:38] [cocoop_training] [INFO] ============================================================
+[2025-12-26 19:41:19] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 10.42%
+[2025-12-26 19:41:19] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 19:41:19] [cocoop_training] [INFO] Epoch 20/100
+[2025-12-26 19:41:19] [cocoop_training] [INFO] ============================================================
+[2025-12-26 19:41:50] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 10.42%
+[2025-12-26 19:42:25] [cocoop_training] [INFO] Val Loss: 2.3027, Val Acc: 10.00%
+[2025-12-26 19:42:26] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 19:42:26] [cocoop_training] [INFO] Epoch 21/100
+[2025-12-26 19:42:26] [cocoop_training] [INFO] ============================================================
+[2025-12-26 19:42:57] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 10.42%
+[2025-12-26 19:42:57] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 19:42:57] [cocoop_training] [INFO] Epoch 22/100
+[2025-12-26 19:42:57] [cocoop_training] [INFO] ============================================================
+[2025-12-26 19:43:29] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 9.38%
+[2025-12-26 19:43:29] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 19:43:29] [cocoop_training] [INFO] Epoch 23/100
+[2025-12-26 19:43:29] [cocoop_training] [INFO] ============================================================
+[2025-12-26 19:44:06] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 10.42%
+[2025-12-26 19:44:06] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 19:44:06] [cocoop_training] [INFO] Epoch 24/100
+[2025-12-26 19:44:06] [cocoop_training] [INFO] ============================================================
+[2025-12-26 19:44:42] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 10.42%
+[2025-12-26 19:44:42] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 19:44:42] [cocoop_training] [INFO] Epoch 25/100
+[2025-12-26 19:44:42] [cocoop_training] [INFO] ============================================================
+[2025-12-26 19:45:11] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 10.42%
+[2025-12-26 19:45:47] [cocoop_training] [INFO] Val Loss: 2.3027, Val Acc: 10.00%
+[2025-12-26 19:45:47] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 19:45:47] [cocoop_training] [INFO] Epoch 26/100
+[2025-12-26 19:45:47] [cocoop_training] [INFO] ============================================================
+[2025-12-26 19:46:28] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 9.38%
+[2025-12-26 19:46:28] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 19:46:28] [cocoop_training] [INFO] Epoch 27/100
+[2025-12-26 19:46:28] [cocoop_training] [INFO] ============================================================
+[2025-12-26 19:47:02] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 10.42%
+[2025-12-26 19:47:02] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 19:47:02] [cocoop_training] [INFO] Epoch 28/100
+[2025-12-26 19:47:02] [cocoop_training] [INFO] ============================================================
+[2025-12-26 19:47:33] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 10.42%
+[2025-12-26 19:47:33] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 19:47:33] [cocoop_training] [INFO] Epoch 29/100
+[2025-12-26 19:47:33] [cocoop_training] [INFO] ============================================================
+[2025-12-26 19:48:09] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 9.38%
+[2025-12-26 19:48:09] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 19:48:09] [cocoop_training] [INFO] Epoch 30/100
+[2025-12-26 19:48:09] [cocoop_training] [INFO] ============================================================
+[2025-12-26 19:48:41] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 10.42%
+[2025-12-26 19:49:15] [cocoop_training] [INFO] Val Loss: 2.3027, Val Acc: 10.00%
+[2025-12-26 19:49:15] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 19:49:15] [cocoop_training] [INFO] Epoch 31/100
+[2025-12-26 19:49:15] [cocoop_training] [INFO] ============================================================
+[2025-12-26 19:49:46] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 9.38%
+[2025-12-26 19:49:46] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 19:49:46] [cocoop_training] [INFO] Epoch 32/100
+[2025-12-26 19:49:46] [cocoop_training] [INFO] ============================================================
+[2025-12-26 19:50:18] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 10.42%
+[2025-12-26 19:50:18] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 19:50:18] [cocoop_training] [INFO] Epoch 33/100
+[2025-12-26 19:50:18] [cocoop_training] [INFO] ============================================================
+[2025-12-26 19:50:48] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 10.42%
+[2025-12-26 19:50:48] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 19:50:48] [cocoop_training] [INFO] Epoch 34/100
+[2025-12-26 19:50:48] [cocoop_training] [INFO] ============================================================
+[2025-12-26 19:51:18] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 9.38%
+[2025-12-26 19:51:18] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 19:51:18] [cocoop_training] [INFO] Epoch 35/100
+[2025-12-26 19:51:18] [cocoop_training] [INFO] ============================================================
+[2025-12-26 19:51:55] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 10.42%
+[2025-12-26 19:52:33] [cocoop_training] [INFO] Val Loss: 2.3027, Val Acc: 10.00%
+[2025-12-26 19:52:33] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 19:52:33] [cocoop_training] [INFO] Epoch 36/100
+[2025-12-26 19:52:33] [cocoop_training] [INFO] ============================================================
+[2025-12-26 19:53:06] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 9.38%
+[2025-12-26 19:53:06] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 19:53:06] [cocoop_training] [INFO] Epoch 37/100
+[2025-12-26 19:53:06] [cocoop_training] [INFO] ============================================================
+[2025-12-26 19:53:46] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 10.42%
+[2025-12-26 19:53:46] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 19:53:46] [cocoop_training] [INFO] Epoch 38/100
+[2025-12-26 19:53:46] [cocoop_training] [INFO] ============================================================
+[2025-12-26 19:54:20] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 10.42%
+[2025-12-26 19:54:20] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 19:54:20] [cocoop_training] [INFO] Epoch 39/100
+[2025-12-26 19:54:20] [cocoop_training] [INFO] ============================================================
+[2025-12-26 19:54:52] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 10.42%
+[2025-12-26 19:54:52] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 19:54:52] [cocoop_training] [INFO] Epoch 40/100
+[2025-12-26 19:54:52] [cocoop_training] [INFO] ============================================================
+[2025-12-26 19:55:26] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 10.42%
+[2025-12-26 19:56:04] [cocoop_training] [INFO] Val Loss: 2.3027, Val Acc: 10.00%
+[2025-12-26 19:56:04] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 19:56:04] [cocoop_training] [INFO] Epoch 41/100
+[2025-12-26 19:56:04] [cocoop_training] [INFO] ============================================================
+[2025-12-26 19:56:35] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 10.42%
+[2025-12-26 19:56:35] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 19:56:35] [cocoop_training] [INFO] Epoch 42/100
+[2025-12-26 19:56:35] [cocoop_training] [INFO] ============================================================
+[2025-12-26 19:57:05] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 10.42%
+[2025-12-26 19:57:05] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 19:57:05] [cocoop_training] [INFO] Epoch 43/100
+[2025-12-26 19:57:05] [cocoop_training] [INFO] ============================================================
+[2025-12-26 19:57:37] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 10.42%
+[2025-12-26 19:57:37] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 19:57:37] [cocoop_training] [INFO] Epoch 44/100
+[2025-12-26 19:57:37] [cocoop_training] [INFO] ============================================================
+[2025-12-26 19:58:15] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 10.42%
+[2025-12-26 19:58:15] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 19:58:15] [cocoop_training] [INFO] Epoch 45/100
+[2025-12-26 19:58:15] [cocoop_training] [INFO] ============================================================
+[2025-12-26 19:58:46] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 9.38%
+[2025-12-26 19:59:16] [cocoop_training] [INFO] Val Loss: 2.3027, Val Acc: 10.00%
+[2025-12-26 19:59:16] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 19:59:16] [cocoop_training] [INFO] Epoch 46/100
+[2025-12-26 19:59:16] [cocoop_training] [INFO] ============================================================
+[2025-12-26 19:59:49] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 10.42%
+[2025-12-26 19:59:49] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 19:59:49] [cocoop_training] [INFO] Epoch 47/100
+[2025-12-26 19:59:49] [cocoop_training] [INFO] ============================================================
+[2025-12-26 20:00:24] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 9.38%
+[2025-12-26 20:00:24] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 20:00:24] [cocoop_training] [INFO] Epoch 48/100
+[2025-12-26 20:00:24] [cocoop_training] [INFO] ============================================================
+[2025-12-26 20:00:57] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 10.42%
+[2025-12-26 20:00:57] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 20:00:57] [cocoop_training] [INFO] Epoch 49/100
+[2025-12-26 20:00:57] [cocoop_training] [INFO] ============================================================
+[2025-12-26 20:01:39] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 10.42%
+[2025-12-26 20:01:39] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 20:01:39] [cocoop_training] [INFO] Epoch 50/100
+[2025-12-26 20:01:39] [cocoop_training] [INFO] ============================================================
+[2025-12-26 20:02:11] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 10.42%
+[2025-12-26 20:02:44] [cocoop_training] [INFO] Val Loss: 2.3027, Val Acc: 10.00%
+[2025-12-26 20:02:45] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 20:02:45] [cocoop_training] [INFO] Epoch 51/100
+[2025-12-26 20:02:45] [cocoop_training] [INFO] ============================================================
+[2025-12-26 20:03:17] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 9.38%
+[2025-12-26 20:03:17] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 20:03:17] [cocoop_training] [INFO] Epoch 52/100
+[2025-12-26 20:03:17] [cocoop_training] [INFO] ============================================================
+[2025-12-26 20:03:55] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 10.42%
+[2025-12-26 20:03:55] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 20:03:55] [cocoop_training] [INFO] Epoch 53/100
+[2025-12-26 20:03:55] [cocoop_training] [INFO] ============================================================
+[2025-12-26 20:04:28] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 9.38%
+[2025-12-26 20:04:28] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 20:04:28] [cocoop_training] [INFO] Epoch 54/100
+[2025-12-26 20:04:28] [cocoop_training] [INFO] ============================================================
+[2025-12-26 20:05:03] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 9.38%
+[2025-12-26 20:05:03] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 20:05:03] [cocoop_training] [INFO] Epoch 55/100
+[2025-12-26 20:05:03] [cocoop_training] [INFO] ============================================================
+[2025-12-26 20:05:41] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 10.42%
+[2025-12-26 20:06:16] [cocoop_training] [INFO] Val Loss: 2.3027, Val Acc: 10.00%
+[2025-12-26 20:06:16] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 20:06:16] [cocoop_training] [INFO] Epoch 56/100
+[2025-12-26 20:06:16] [cocoop_training] [INFO] ============================================================
+[2025-12-26 20:06:46] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 10.42%
+[2025-12-26 20:06:46] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 20:06:46] [cocoop_training] [INFO] Epoch 57/100
+[2025-12-26 20:06:46] [cocoop_training] [INFO] ============================================================
+[2025-12-26 20:07:18] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 10.42%
+[2025-12-26 20:07:18] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 20:07:18] [cocoop_training] [INFO] Epoch 58/100
+[2025-12-26 20:07:18] [cocoop_training] [INFO] ============================================================
+[2025-12-26 20:07:56] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 10.42%
+[2025-12-26 20:07:56] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 20:07:56] [cocoop_training] [INFO] Epoch 59/100
+[2025-12-26 20:07:56] [cocoop_training] [INFO] ============================================================
+[2025-12-26 20:08:34] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 10.42%
+[2025-12-26 20:08:34] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 20:08:34] [cocoop_training] [INFO] Epoch 60/100
+[2025-12-26 20:08:34] [cocoop_training] [INFO] ============================================================
+[2025-12-26 20:09:11] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 10.42%
+[2025-12-26 20:09:49] [cocoop_training] [INFO] Val Loss: 2.3027, Val Acc: 10.00%
+[2025-12-26 20:09:49] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 20:09:49] [cocoop_training] [INFO] Epoch 61/100
+[2025-12-26 20:09:49] [cocoop_training] [INFO] ============================================================
+[2025-12-26 20:10:20] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 10.42%
+[2025-12-26 20:10:20] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 20:10:20] [cocoop_training] [INFO] Epoch 62/100
+[2025-12-26 20:10:20] [cocoop_training] [INFO] ============================================================
+[2025-12-26 20:10:54] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 9.38%
+[2025-12-26 20:10:54] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 20:10:54] [cocoop_training] [INFO] Epoch 63/100
+[2025-12-26 20:10:54] [cocoop_training] [INFO] ============================================================
+[2025-12-26 20:11:32] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 10.42%
+[2025-12-26 20:11:32] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 20:11:32] [cocoop_training] [INFO] Epoch 64/100
+[2025-12-26 20:11:32] [cocoop_training] [INFO] ============================================================
+[2025-12-26 20:12:16] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 9.38%
+[2025-12-26 20:12:16] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 20:12:16] [cocoop_training] [INFO] Epoch 65/100
+[2025-12-26 20:12:16] [cocoop_training] [INFO] ============================================================
+[2025-12-26 20:12:49] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 10.42%
+[2025-12-26 20:13:23] [cocoop_training] [INFO] Val Loss: 2.3027, Val Acc: 10.00%
+[2025-12-26 20:13:23] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 20:13:23] [cocoop_training] [INFO] Epoch 66/100
+[2025-12-26 20:13:23] [cocoop_training] [INFO] ============================================================
+[2025-12-26 20:13:57] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 10.42%
+[2025-12-26 20:13:57] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 20:13:57] [cocoop_training] [INFO] Epoch 67/100
+[2025-12-26 20:13:57] [cocoop_training] [INFO] ============================================================
+[2025-12-26 20:14:30] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 9.38%
+[2025-12-26 20:14:30] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 20:14:30] [cocoop_training] [INFO] Epoch 68/100
+[2025-12-26 20:14:30] [cocoop_training] [INFO] ============================================================
+[2025-12-26 20:15:01] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 9.38%
+[2025-12-26 20:15:01] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 20:15:01] [cocoop_training] [INFO] Epoch 69/100
+[2025-12-26 20:15:01] [cocoop_training] [INFO] ============================================================
+[2025-12-26 20:15:39] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 10.42%
+[2025-12-26 20:15:39] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 20:15:39] [cocoop_training] [INFO] Epoch 70/100
+[2025-12-26 20:15:39] [cocoop_training] [INFO] ============================================================
+[2025-12-26 20:16:10] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 10.42%
+[2025-12-26 20:16:43] [cocoop_training] [INFO] Val Loss: 2.3027, Val Acc: 10.00%
+[2025-12-26 20:16:43] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 20:16:43] [cocoop_training] [INFO] Epoch 71/100
+[2025-12-26 20:16:43] [cocoop_training] [INFO] ============================================================
+[2025-12-26 20:17:16] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 10.42%
+[2025-12-26 20:17:16] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 20:17:16] [cocoop_training] [INFO] Epoch 72/100
+[2025-12-26 20:17:16] [cocoop_training] [INFO] ============================================================
+[2025-12-26 20:17:47] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 10.42%
+[2025-12-26 20:17:47] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 20:17:47] [cocoop_training] [INFO] Epoch 73/100
+[2025-12-26 20:17:47] [cocoop_training] [INFO] ============================================================
+[2025-12-26 20:18:19] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 10.42%
+[2025-12-26 20:18:19] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 20:18:19] [cocoop_training] [INFO] Epoch 74/100
+[2025-12-26 20:18:19] [cocoop_training] [INFO] ============================================================
+[2025-12-26 20:18:51] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 9.38%
+[2025-12-26 20:18:51] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 20:18:51] [cocoop_training] [INFO] Epoch 75/100
+[2025-12-26 20:18:51] [cocoop_training] [INFO] ============================================================
+[2025-12-26 20:19:23] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 9.38%
+[2025-12-26 20:19:58] [cocoop_training] [INFO] Val Loss: 2.3027, Val Acc: 10.00%
+[2025-12-26 20:19:58] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 20:19:58] [cocoop_training] [INFO] Epoch 76/100
+[2025-12-26 20:19:58] [cocoop_training] [INFO] ============================================================
+[2025-12-26 20:20:36] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 10.42%
+[2025-12-26 20:20:36] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 20:20:36] [cocoop_training] [INFO] Epoch 77/100
+[2025-12-26 20:20:36] [cocoop_training] [INFO] ============================================================
+[2025-12-26 20:21:11] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 10.42%
+[2025-12-26 20:21:11] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 20:21:11] [cocoop_training] [INFO] Epoch 78/100
+[2025-12-26 20:21:11] [cocoop_training] [INFO] ============================================================
+[2025-12-26 20:21:46] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 9.38%
+[2025-12-26 20:21:46] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 20:21:46] [cocoop_training] [INFO] Epoch 79/100
+[2025-12-26 20:21:46] [cocoop_training] [INFO] ============================================================
+[2025-12-26 20:22:19] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 10.42%
+[2025-12-26 20:22:19] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 20:22:19] [cocoop_training] [INFO] Epoch 80/100
+[2025-12-26 20:22:19] [cocoop_training] [INFO] ============================================================
+[2025-12-26 20:22:49] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 9.38%
+[2025-12-26 20:23:20] [cocoop_training] [INFO] Val Loss: 2.3027, Val Acc: 10.00%
+[2025-12-26 20:23:21] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 20:23:21] [cocoop_training] [INFO] Epoch 81/100
+[2025-12-26 20:23:21] [cocoop_training] [INFO] ============================================================
+[2025-12-26 20:23:54] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 9.38%
+[2025-12-26 20:23:54] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 20:23:54] [cocoop_training] [INFO] Epoch 82/100
+[2025-12-26 20:23:54] [cocoop_training] [INFO] ============================================================
+[2025-12-26 20:24:30] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 9.38%
+[2025-12-26 20:24:30] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 20:24:30] [cocoop_training] [INFO] Epoch 83/100
+[2025-12-26 20:24:30] [cocoop_training] [INFO] ============================================================
+[2025-12-26 20:25:02] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 9.38%
+[2025-12-26 20:25:02] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 20:25:02] [cocoop_training] [INFO] Epoch 84/100
+[2025-12-26 20:25:02] [cocoop_training] [INFO] ============================================================
+[2025-12-26 20:25:34] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 9.38%
+[2025-12-26 20:25:34] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 20:25:34] [cocoop_training] [INFO] Epoch 85/100
+[2025-12-26 20:25:34] [cocoop_training] [INFO] ============================================================
+[2025-12-26 20:26:08] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 10.42%
+[2025-12-26 20:26:47] [cocoop_training] [INFO] Val Loss: 2.3027, Val Acc: 10.00%
+[2025-12-26 20:26:47] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 20:26:47] [cocoop_training] [INFO] Epoch 86/100
+[2025-12-26 20:26:47] [cocoop_training] [INFO] ============================================================
+[2025-12-26 20:27:24] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 10.42%
+[2025-12-26 20:27:24] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 20:27:24] [cocoop_training] [INFO] Epoch 87/100
+[2025-12-26 20:27:24] [cocoop_training] [INFO] ============================================================
+[2025-12-26 20:28:08] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 9.38%
+[2025-12-26 20:28:08] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 20:28:08] [cocoop_training] [INFO] Epoch 88/100
+[2025-12-26 20:28:08] [cocoop_training] [INFO] ============================================================
+[2025-12-26 20:28:40] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 10.42%
+[2025-12-26 20:28:40] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 20:28:40] [cocoop_training] [INFO] Epoch 89/100
+[2025-12-26 20:28:40] [cocoop_training] [INFO] ============================================================
+[2025-12-26 20:29:11] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 10.42%
+[2025-12-26 20:29:11] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 20:29:11] [cocoop_training] [INFO] Epoch 90/100
+[2025-12-26 20:29:11] [cocoop_training] [INFO] ============================================================
+[2025-12-26 20:29:49] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 9.38%
+[2025-12-26 20:30:20] [cocoop_training] [INFO] Val Loss: 2.3027, Val Acc: 10.00%
+[2025-12-26 20:30:21] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 20:30:21] [cocoop_training] [INFO] Epoch 91/100
+[2025-12-26 20:30:21] [cocoop_training] [INFO] ============================================================
+[2025-12-26 20:30:52] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 10.42%
+[2025-12-26 20:30:52] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 20:30:52] [cocoop_training] [INFO] Epoch 92/100
+[2025-12-26 20:30:52] [cocoop_training] [INFO] ============================================================
+[2025-12-26 20:31:23] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 9.38%
+[2025-12-26 20:31:23] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 20:31:23] [cocoop_training] [INFO] Epoch 93/100
+[2025-12-26 20:31:23] [cocoop_training] [INFO] ============================================================
+[2025-12-26 20:31:54] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 10.42%
+[2025-12-26 20:31:54] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 20:31:54] [cocoop_training] [INFO] Epoch 94/100
+[2025-12-26 20:31:54] [cocoop_training] [INFO] ============================================================
+[2025-12-26 20:32:27] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 10.42%
+[2025-12-26 20:32:27] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 20:32:27] [cocoop_training] [INFO] Epoch 95/100
+[2025-12-26 20:32:27] [cocoop_training] [INFO] ============================================================
+[2025-12-26 20:33:04] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 10.42%
+[2025-12-26 20:33:42] [cocoop_training] [INFO] Val Loss: 2.3027, Val Acc: 10.00%
+[2025-12-26 20:33:42] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 20:33:42] [cocoop_training] [INFO] Epoch 96/100
+[2025-12-26 20:33:42] [cocoop_training] [INFO] ============================================================
+[2025-12-26 20:34:25] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 9.38%
+[2025-12-26 20:34:25] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 20:34:25] [cocoop_training] [INFO] Epoch 97/100
+[2025-12-26 20:34:25] [cocoop_training] [INFO] ============================================================
+[2025-12-26 20:34:58] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 10.42%
+[2025-12-26 20:34:58] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 20:34:58] [cocoop_training] [INFO] Epoch 98/100
+[2025-12-26 20:34:58] [cocoop_training] [INFO] ============================================================
+[2025-12-26 20:35:35] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 10.42%
+[2025-12-26 20:35:35] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 20:35:35] [cocoop_training] [INFO] Epoch 99/100
+[2025-12-26 20:35:35] [cocoop_training] [INFO] ============================================================
+[2025-12-26 20:36:11] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 10.42%
+[2025-12-26 20:36:11] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 20:36:11] [cocoop_training] [INFO] Epoch 100/100
+[2025-12-26 20:36:11] [cocoop_training] [INFO] ============================================================
+[2025-12-26 20:36:47] [cocoop_training] [INFO] Train Loss: 2.3027, Train Acc: 10.42%
+[2025-12-26 20:37:28] [cocoop_training] [INFO] Val Loss: 2.3027, Val Acc: 10.00%
+[2025-12-26 20:37:29] [cocoop_training] [INFO] 
+============================================================
+[2025-12-26 20:37:29] [cocoop_training] [INFO] Final Evaluation
+[2025-12-26 20:37:29] [cocoop_training] [INFO] ============================================================
+[2025-12-26 20:38:10] [cocoop_training] [INFO] 
+Final Validation Accuracy: 10.00%
+[2025-12-26 20:38:10] [cocoop_training] [INFO] Best Validation Accuracy: 10.00%
+[2025-12-26 20:38:10] [cocoop_training] [INFO] 
+Training completed!

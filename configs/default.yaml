@@ -1,0 +1,115 @@
+# Dataset configuration
+data:
+  root_dir: "./datasets/state_farm"
+  train_dir: "train"
+  val_dir: "val"
+  test_dir: "test"
+  num_classes: 10
+  class_names:
+    - "safe driving"
+    - "texting right"
+    - "talking on the phone right"
+    - "texting left"
+    - "talking on the phone left"
+    - "operating the radio"
+    - "drinking"
+    - "reaching behind"
+    - "hair and makeup"
+    - "talking to passenger"
+
+  # For quick experiments, set samples per class
+  samples_per_class:
+    train: -1  # Set to -1 for full dataset
+    val: -1    # Set to -1 for full dataset
+
+# CLIP model configuration
+clip:
+  model_name: "ViT-B/32"  # Options: "RN50", "RN101", "ViT-B/32", "ViT-B/16"
+  device: "cuda"  # "cuda" or "cpu"
+
+# Model checkpoint configuration
+model:
+  checkpoint_path: "C:/PycharmProjects/DriverDistractionCLIP/outputs/checkpoints/coop_best.pth"
+  resume_training: true
+  pretrained: true
+
+prompt:
+  templates:
+    - "a photo of a driver {}"
+    - "driver behavior: {}"
+    - "distracted driving: {}"
+  template_idx: 0  # Which template to use
+
+# CoOp configuration
+coop:
+  n_ctx: 8  # Number of context tokens
+  ctx_init: ""  # Context initialization (empty for random)
+  class_specific_context: true  # Whether to use class-specific context
+  learning_rate: 0.002
+  weight_decay: 0.0008
+  momentum: 0.9
+  epochs: 50
+  batch_size: 32
+  warmup_epochs: 10
+  scheduler: "cosine"
+  #lr_decay_steps: [30, 60, 90]
+# CoCoOp configuration
+cocoop:
+  n_ctx: 8  # Number of context tokens
+  ctx_init: ""  # Context initialization
+  meta_net_hidden_dim: 128  # Meta-Net hidden dimension
+  learning_rate: 0.001
+  weight_decay: 0.0005
+  momentum: 0.9
+  epochs: 100
+  batch_size: 32
+  warmup_epochs: 1
+
+# Training configuration
+train:
+  seed: 42
+  num_workers: 4
+  pin_memory: true
+  print_freq: 10
+  eval_freq: 5  # Evaluate every N epochs
+  save_freq: 10  # Save checkpoint every N epochs
+  grad_clip: 0.5
+
+# Evaluation configuration
+eval:
+  batch_size: 64
+  top_k: 5  # For top-k accuracy
+
+  model_checkpoint: "C:/PycharmProjects/DriverDistractionCLIP/outputs/checkpoints/coop_best.pth"
+
+# Weights & Biases configuration
+wandb:
+  enabled: true
+  project: "driver-distraction-detection"
+  entity: "driver-distraction-detection"
+  tags: ["experiment", "clip", "fine-tuning"]
+  notes: "Using locally trained CoOp model for fine-tuning and evaluation"
+  offline_mode: false
+  log_interval: 10
+
+  save_code: true
+  resume: "allow"
+  sync_tensorboard: false
+  save_weights_only: false
+
+# Output paths
+output:
+  checkpoint_dir: "./outputs/checkpoints"
+  log_dir: "./outputs/logs"
+
+  results_dir: "./outputs/results"
+  figures_dir: "./outputs/figures"
+  predictions_dir: "./outputs/predictions"
+
+# Inference configuration
+inference:
+  model_path: "C:/PycharmProjects/DriverDistractionCLIP/outputs/checkpoints/coop_best.pth"
+  batch_size: 32
+  device: "cuda"
+  save_predictions: true
+  output_format: "json"  # json, csv, or txt

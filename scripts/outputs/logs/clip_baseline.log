@@ -1,0 +1,5 @@
+[2026-03-21 16:19:26] [clip_baseline] [INFO] ============================================================
+[2026-03-21 16:19:26] [clip_baseline] [INFO] CLIP Zero-Shot Baseline Evaluation
+[2026-03-21 16:19:26] [clip_baseline] [INFO] ============================================================
+[2026-03-21 16:19:26] [clip_baseline] [INFO] Device: cuda
+[2026-03-21 16:19:26] [clip_baseline] [INFO] Model: ViT-B/32

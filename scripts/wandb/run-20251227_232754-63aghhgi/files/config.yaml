@@ -1,0 +1,169 @@
+wandb_version: 1
+
+_wandb:
+  desc: null
+  value:
+    code_path: code/scripts/train_coop.py
+    python_version: 3.12.12
+    cli_version: 0.23.1
+    framework: torch
+    is_jupyter_run: false
+    is_kaggle_kernel: true
+    start_time: 1766849276
+    t:
+      1:
+      - 1
+      - 5
+      - 41
+      - 49
+      - 53
+      - 80
+      2:
+      - 1
+      - 5
+      - 41
+      - 49
+      - 53
+      - 80
+      3:
+      - 13
+      - 15
+      - 16
+      - 42
+      4: 3.12.12
+      5: 0.23.1
+      8:
+      - 2
+      - 3
+      13: windows-amd64
+    e:
+      v27z7fbim2dxcvaou00h8hmoy9ll6p43:
+        os: Windows-11-10.0.22631-SP0
+        python: CPython 3.12.12
+        started_at: '2025-12-27T15:27:54.022174Z'
+        program: C:\PycharmProjects\DriverDistractionCLIP\scripts\train_coop.py
+        code_path: scripts\train_coop.py
+        code_path_local: train_coop.py
+        email: bmmbll1881@gmail.com
+        root: C:\PycharmProjects\DriverDistractionCLIP\scripts
+        host: LAPTOP-U8U9BAQ9
+        executable: C:\condaData\pkgs_dirs\my_env\python.exe
+        writer_id: v27z7fbim2dxcvaou00h8hmoy9ll6p43
+data:
+  desc: null
+  value:
+    root_dir: ./datasets/state_farm
+    train_dir: train
+    val_dir: val
+    test_dir: test
+    num_classes: 10
+    class_names:
+    - safe driving
+    - texting right
+    - talking on the phone right
+    - texting left
+    - talking on the phone left
+    - operating the radio
+    - drinking
+    - reaching behind
+    - hair and makeup
+    - talking to passenger
+    samples_per_class:
+      train: -1
+      val: -1
+clip:
+  desc: null
+  value:
+    model_name: ViT-B/32
+    device: cuda
+model:
+  desc: null
+  value:
+    checkpoint_path: C:/PycharmProjects/DriverDistractionCLIP/outputs/checkpoints/coop_best.pth
+    resume_training: false
+    pretrained: true
+    load_checkpoint: false
+prompt:
+  desc: null
+  value:
+    templates:
+    - a photo of a driver {}
+    - 'driver behavior: {}'
+    - 'distracted driving: {}'
+    template_idx: 0
+coop:
+  desc: null
+  value:
+    n_ctx: 8
+    ctx_init: ''
+    class_specific_context: false
+    learning_rate: 0.0001
+    weight_decay: 0.0003
+    momentum: 0.9
+    epochs: 20
+    batch_size: 32
+    warmup_epochs: 10
+    scheduler: cosine
+cocoop:
+  desc: null
+  value:
+    n_ctx: 4
+    ctx_init: ''
+    meta_net_hidden_dim: 128
+    learning_rate: 0.001
+    weight_decay: 0.0005
+    momentum: 0.9
+    epochs: 100
+    batch_size: 32
+    warmup_epochs: 1
+train:
+  desc: null
+  value:
+    seed: 42
+    num_workers: 4
+    pin_memory: true
+    print_freq: 10
+    eval_freq: 5
+    save_freq: 10
+    grad_clip: 0.5
+    patience: 20
+    log_interval: 10
+eval:
+  desc: null
+  value:
+    batch_size: 64
+    top_k: 5
+    model_checkpoint: C:/PycharmProjects/DriverDistractionCLIP/outputs/checkpoints/coop_best.pth
+wandb:
+  desc: null
+  value:
+    enabled: true
+    project: driver-distraction-detection
+    entity: ''
+    tags:
+    - experiment
+    - clip
+    - fine-tuning
+    notes: Using locally trained CoOp model for fine-tuning and evaluation
+    offline_mode: false
+    log_interval: 10
+    save_code: true
+    resume: allow
+    sync_tensorboard: false
+    save_weights_only: false
+output:
+  desc: null
+  value:
+    checkpoint_dir: ./outputs/checkpoints
+    log_dir: ./outputs/logs
+    results_dir: ./outputs/results
+    figures_dir: ./outputs/figures
+    predictions_dir: ./outputs/predictions
+inference:
+  desc: null
+  value:
+    model_path: C:/PycharmProjects/DriverDistractionCLIP/outputs/checkpoints/coop_best.pth
+    batch_size: 32
+    device: cuda
+    save_predictions: true
+    output_format: json

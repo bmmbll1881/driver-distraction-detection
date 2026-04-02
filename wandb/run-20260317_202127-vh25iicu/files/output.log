@@ -1,0 +1,175 @@
+[2026-03-17 20:21:31] [coop_training] [INFO] WandB initialized
+[2026-03-17 20:21:31] [coop_training] [INFO]
+Loading datasets...
+C:\condaData\pkgs_dirs\my_env\Lib\site-packages\albumentations\core\validation.py:114: UserWarning: ShiftScaleRotate is a special case of Affine transform. Please use Affine transform instead.
+  original_init(self, **validated_kwargs)
+C:\PycharmProjects\DriverDistractionCLIP\data\transforms.py:33: UserWarning: Argument(s) 'var_limit' are not valid for transform GaussNoise
+  A.GaussNoise(var_limit=(10.0, 50.0)),
+Loaded 12703 images from datasets\state_farm\train
+Class distribution: {'safe driving': 1235, 'texting right': 1248, 'talking on the phone right': 1229, 'texting left': 1319, 'talking on the phone left': 1230, 'operating the radio': 1312, 'drinking': 1375, 'reaching behind': 1372, 'hair and makeup': 1296, 'talking to passenger': 1087}
+Loaded 4786 images from datasets\state_farm\val
+Class distribution: {'safe driving': 502, 'texting right': 513, 'talking on the phone right': 440, 'texting left': 501, 'talking on the phone left': 464, 'operating the radio': 530, 'drinking': 520, 'reaching behind': 480, 'hair and makeup': 461, 'talking to passenger': 375}
+[2026-03-17 20:21:31] [coop_training] [INFO] Training samples: 12703
+[2026-03-17 20:21:31] [coop_training] [INFO] Validation samples: 4786
+[2026-03-17 20:21:31] [coop_training] [INFO]
+Creating CoOp model...
+Loading original CLIP model: ViT-B/32
+Context randomly initialized
+Using shared context
+CoOp initialized with 8 context tokens
+Context shape: torch.Size([8, 512])
+Context requires_grad: True
+Learnable parameters: 4096
+[2026-03-17 20:21:34] [coop_training] [INFO]
+Attempting to resume training from: C:/PycharmProjects/DriverDistractionCLIP/outputs/checkpoints/coop_best.pth
+C:\PycharmProjects\DriverDistractionCLIP\scripts\train_coop.py:101: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  checkpoint = torch.load(checkpoint_path, map_location=device)
+[2026-03-17 20:21:34] [coop_training] [INFO] ✓ Successfully loaded checkpoint from C:/PycharmProjects/DriverDistractionCLIP/outputs/checkpoints/coop_best.pth
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\condaData\pkgs_dirs\my_env\Lib\logging\__init__.py", line 1163, in emit
+    stream.write(msg + self.terminator)
+UnicodeEncodeError: 'gbk' codec can't encode character '\u2713' in position 45: illegal multibyte sequence
+Call stack:
+  File "C:\PycharmProjects\DriverDistractionCLIP\scripts\train_coop.py", line 547, in <module>
+    main()
+  File "C:\PycharmProjects\DriverDistractionCLIP\scripts\train_coop.py", line 303, in main
+    checkpoint, start_epoch, best_acc = load_checkpoint_safe(model, checkpoint_path, device, logger)
+  File "C:\PycharmProjects\DriverDistractionCLIP\scripts\train_coop.py", line 124, in load_checkpoint_safe
+    logger.info(f"✓ Successfully loaded checkpoint from {checkpoint_path}")
+Message: '✓ Successfully loaded checkpoint from C:/PycharmProjects/DriverDistractionCLIP/outputs/checkpoints/coop_best.pth'
+Arguments: ()
+[2026-03-17 20:21:34] [coop_training] [INFO]   Previous training stopped at epoch 20
+[2026-03-17 20:21:34] [coop_training] [INFO]   Previous best accuracy: 25.01%
+[2026-03-17 20:21:34] [coop_training] [INFO]   Resuming training from epoch 21
+[2026-03-17 20:21:34] [coop_training] [INFO] Model created with 8 context tokens
+[2026-03-17 20:21:34] [coop_training] [INFO] Context shape: torch.Size([8, 512])
+[2026-03-17 20:21:34] [coop_training] [INFO] Trainable parameters: 4096
+[2026-03-17 20:21:34] [coop_training] [INFO] Optimizing context parameters: torch.Size([8, 512])
+[2026-03-17 20:21:34] [coop_training] [INFO] Optimizer: AdamW, lr=0.0005, weight_decay=0.0003
+[2026-03-17 20:21:34] [coop_training] [INFO] Optimizer state restored from checkpoint
+[2026-03-17 20:21:34] [coop_training] [INFO] Total epochs: 120
+[2026-03-17 20:21:34] [coop_training] [INFO] Warmup epochs: 3
+[2026-03-17 20:21:34] [coop_training] [INFO] Starting from epoch: 21
+[2026-03-17 20:21:34] [coop_training] [INFO] Using fixed learning rate during warmup, then cosine annealing
+[2026-03-17 20:21:34] [coop_training] [INFO]
+============================================================
+[2026-03-17 20:21:34] [coop_training] [INFO] Starting Training
+[2026-03-17 20:21:34] [coop_training] [INFO] ============================================================
+[2026-03-17 20:21:34] [coop_training] [INFO] Gradient clipping: 0.5
+[2026-03-17 20:21:34] [coop_training] [INFO]
+========================================
+[2026-03-17 20:21:34] [coop_training] [INFO] Epoch 21/120
+[2026-03-17 20:21:34] [coop_training] [INFO] ========================================
+[2026-03-17 20:21:34] [coop_training] [INFO] Learning rate: 0.000095
+[2026-03-17 20:21:34] [coop_training] [INFO] Cosine annealing phase
+[2026-03-17 20:22:26] [coop_training] [INFO] Train Loss: 2.1419, Train Acc: 23.51%
+Epoch 21 [Val]: 100%|████████████████████████████████████████████████████████████████████████████████| 75/75 [00:34<00:00,  2.18it/s, loss=2.24, acc=0, top5=54]
+[2026-03-17 20:23:00] [coop_training] [INFO] Val Loss: 2.1211, Val Acc: 25.93%
+[2026-03-17 20:23:00] [coop_training] [INFO] [SUCCESS] New best validation accuracy
+Checkpoint saved to outputs\checkpoints\coop_best.pth
+[2026-03-17 20:23:01] [coop_training] [INFO] [SAVED] New best model saved! Accuracy: 25.93%
+[2026-03-17 20:23:01] [coop_training] [INFO]
+========================================
+[2026-03-17 20:23:01] [coop_training] [INFO] Epoch 22/120
+[2026-03-17 20:23:01] [coop_training] [INFO] ========================================
+[2026-03-17 20:23:01] [coop_training] [INFO] Learning rate: 0.000094
+[2026-03-17 20:23:01] [coop_training] [INFO] Cosine annealing phase
+[2026-03-17 20:23:48] [coop_training] [INFO] Train Loss: 2.1404, Train Acc: 23.46%
+[2026-03-17 20:23:48] [coop_training] [INFO]
+========================================
+[2026-03-17 20:23:48] [coop_training] [INFO] Epoch 23/120
+[2026-03-17 20:23:48] [coop_training] [INFO] ========================================
+[2026-03-17 20:23:48] [coop_training] [INFO] Learning rate: 0.000094
+[2026-03-17 20:23:48] [coop_training] [INFO] Cosine annealing phase
+[2026-03-17 20:24:36] [coop_training] [INFO] Train Loss: 2.1389, Train Acc: 23.61%
+[2026-03-17 20:24:36] [coop_training] [INFO]
+========================================
+[2026-03-17 20:24:36] [coop_training] [INFO] Epoch 24/120
+[2026-03-17 20:24:36] [coop_training] [INFO] ========================================
+[2026-03-17 20:24:36] [coop_training] [INFO] Learning rate: 0.000093
+[2026-03-17 20:24:36] [coop_training] [INFO] Cosine annealing phase
+[2026-03-17 20:25:24] [coop_training] [INFO] Train Loss: 2.1336, Train Acc: 24.37%
+[2026-03-17 20:25:24] [coop_training] [INFO]
+========================================
+[2026-03-17 20:25:24] [coop_training] [INFO] Epoch 25/120
+[2026-03-17 20:25:24] [coop_training] [INFO] ========================================
+[2026-03-17 20:25:24] [coop_training] [INFO] Learning rate: 0.000092
+[2026-03-17 20:25:24] [coop_training] [INFO] Cosine annealing phase
+[2026-03-17 20:26:11] [coop_training] [INFO] Train Loss: 2.1326, Train Acc: 23.67%
+Epoch 25 [Val]: 100%|█████████████████████████████████████████████████████████████████████████████████| 75/75 [00:35<00:00,  2.14it/s, loss=2.44, acc=0, top5=0]
+[2026-03-17 20:26:46] [coop_training] [INFO] Val Loss: 2.1266, Val Acc: 21.65%
+[2026-03-17 20:26:46] [coop_training] [INFO] No improvement for 1 epochs (best: 25.93%)
+[2026-03-17 20:26:46] [coop_training] [INFO]
+========================================
+[2026-03-17 20:26:46] [coop_training] [INFO] Epoch 26/120
+[2026-03-17 20:26:46] [coop_training] [INFO] ========================================
+[2026-03-17 20:26:46] [coop_training] [INFO] Learning rate: 0.000092
+[2026-03-17 20:26:46] [coop_training] [INFO] Cosine annealing phase
+Traceback (most recent call last):
+  File "C:\PycharmProjects\DriverDistractionCLIP\scripts\train_coop.py", line 547, in <module>
+    main()
+  File "C:\PycharmProjects\DriverDistractionCLIP\scripts\train_coop.py", line 374, in main
+    train_metrics = train_epoch_simple(
+                    ^^^^^^^^^^^^^^^^^^^
+  File "C:\PycharmProjects\DriverDistractionCLIP\scripts\train_coop.py", line 153, in train_epoch_simple
+    logits = model(images)
+             ^^^^^^^^^^^^^
+  File "C:\condaData\pkgs_dirs\my_env\Lib\site-packages\torch\nn\modules\module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\condaData\pkgs_dirs\my_env\Lib\site-packages\torch\nn\modules\module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\PycharmProjects\DriverDistractionCLIP\models\coop.py", line 223, in forward
+    text_features = self.encode_text(prompts)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\PycharmProjects\DriverDistractionCLIP\models\coop.py", line 187, in encode_text
+    x = text_encoder(x)
+        ^^^^^^^^^^^^^^^
+  File "C:\condaData\pkgs_dirs\my_env\Lib\site-packages\torch\nn\modules\module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\condaData\pkgs_dirs\my_env\Lib\site-packages\torch\nn\modules\module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\condaData\pkgs_dirs\my_env\Lib\site-packages\clip\model.py", line 203, in forward
+    return self.resblocks(x)
+           ^^^^^^^^^^^^^^^^^
+  File "C:\condaData\pkgs_dirs\my_env\Lib\site-packages\torch\nn\modules\module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\condaData\pkgs_dirs\my_env\Lib\site-packages\torch\nn\modules\module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\condaData\pkgs_dirs\my_env\Lib\site-packages\torch\nn\modules\container.py", line 250, in forward
+    input = module(input)
+            ^^^^^^^^^^^^^
+  File "C:\condaData\pkgs_dirs\my_env\Lib\site-packages\torch\nn\modules\module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\condaData\pkgs_dirs\my_env\Lib\site-packages\torch\nn\modules\module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\condaData\pkgs_dirs\my_env\Lib\site-packages\clip\model.py", line 190, in forward
+    x = x + self.attention(self.ln_1(x))
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\condaData\pkgs_dirs\my_env\Lib\site-packages\clip\model.py", line 187, in attention
+    return self.attn(x, x, x, need_weights=False, attn_mask=self.attn_mask)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\condaData\pkgs_dirs\my_env\Lib\site-packages\torch\nn\modules\module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\condaData\pkgs_dirs\my_env\Lib\site-packages\torch\nn\modules\module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\condaData\pkgs_dirs\my_env\Lib\site-packages\torch\nn\modules\activation.py", line 1368, in forward
+    attn_output, attn_output_weights = F.multi_head_attention_forward(
+                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\condaData\pkgs_dirs\my_env\Lib\site-packages\torch\nn\functional.py", line 6097, in multi_head_attention_forward
+    q, k, v = _in_projection_packed(query, key, value, in_proj_weight, in_proj_bias)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\condaData\pkgs_dirs\my_env\Lib\site-packages\torch\nn\functional.py", line 5507, in _in_projection_packed
+    .squeeze(-2)
+     ^^^^^^^^^^^
+KeyboardInterrupt
