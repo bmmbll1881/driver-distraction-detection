@@ -1,0 +1,13 @@
+{"time":"2026-04-25T22:20:25.812304597+08:00","level":"INFO","msg":"stream: starting","core version":"0.24.2"}
+{"time":"2026-04-25T22:20:27.400835377+08:00","level":"INFO","msg":"stream: created new stream","id":"6mmuj92p"}
+{"time":"2026-04-25T22:20:27.401006938+08:00","level":"INFO","msg":"handler: started","stream_id":"6mmuj92p"}
+{"time":"2026-04-25T22:20:27.401254839+08:00","level":"INFO","msg":"stream: started","id":"6mmuj92p"}
+{"time":"2026-04-25T22:20:27.401299539+08:00","level":"INFO","msg":"writer: started","stream_id":"6mmuj92p"}
+{"time":"2026-04-25T22:20:27.401302999+08:00","level":"INFO","msg":"sender: started","stream_id":"6mmuj92p"}
+{"time":"2026-04-25T22:20:28.316249346+08:00","level":"ERROR","msg":"error getting latest commit","error":"exit status 128"}
+{"time":"2026-04-25T22:25:49.086643595+08:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2026-04-25T22:25:49.744306744+08:00","level":"INFO","msg":"handler: operation stats","stats":{}}
+{"time":"2026-04-25T22:25:49.752294291+08:00","level":"INFO","msg":"stream: closing","id":"6mmuj92p"}
+{"time":"2026-04-25T22:25:49.75232885+08:00","level":"INFO","msg":"handler: closed","stream_id":"6mmuj92p"}
+{"time":"2026-04-25T22:25:49.752553735+08:00","level":"INFO","msg":"sender: closed","stream_id":"6mmuj92p"}
+{"time":"2026-04-25T22:25:49.752586788+08:00","level":"INFO","msg":"stream: closed","id":"6mmuj92p"}

@@ -1,0 +1,13 @@
+{"time":"2026-04-25T22:08:54.308400608+08:00","level":"INFO","msg":"stream: starting","core version":"0.24.2"}
+{"time":"2026-04-25T22:08:55.40031085+08:00","level":"INFO","msg":"stream: created new stream","id":"palhuake"}
+{"time":"2026-04-25T22:08:55.400525223+08:00","level":"INFO","msg":"handler: started","stream_id":"palhuake"}
+{"time":"2026-04-25T22:08:55.400678814+08:00","level":"INFO","msg":"stream: started","id":"palhuake"}
+{"time":"2026-04-25T22:08:55.400725217+08:00","level":"INFO","msg":"writer: started","stream_id":"palhuake"}
+{"time":"2026-04-25T22:08:55.400725952+08:00","level":"INFO","msg":"sender: started","stream_id":"palhuake"}
+{"time":"2026-04-25T22:08:56.5884837+08:00","level":"ERROR","msg":"error getting latest commit","error":"exit status 128"}
+{"time":"2026-04-25T22:14:16.336235101+08:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2026-04-25T22:14:17.009563508+08:00","level":"INFO","msg":"handler: operation stats","stats":{}}
+{"time":"2026-04-25T22:14:17.016750625+08:00","level":"INFO","msg":"stream: closing","id":"palhuake"}
+{"time":"2026-04-25T22:14:17.016781038+08:00","level":"INFO","msg":"handler: closed","stream_id":"palhuake"}
+{"time":"2026-04-25T22:14:17.016995714+08:00","level":"INFO","msg":"sender: closed","stream_id":"palhuake"}
+{"time":"2026-04-25T22:14:17.01702839+08:00","level":"INFO","msg":"stream: closed","id":"palhuake"}

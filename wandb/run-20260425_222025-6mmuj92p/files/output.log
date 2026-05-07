@@ -1,0 +1,68 @@
+[2026-04-25 22:20:28] [Tip-Adapter-Fusion] [INFO] WandB initialized
+[2026-04-25 22:20:28] [Tip-Adapter-Fusion] [INFO] Loading CoCoOp model from checkpoint...
+Loading original CLIP model: ViT-L/14
+Class-specific context randomly initialized
+CoCoOp initialized with 8 context tokens (class-specific context)
+MetaNet hidden dim: 128
+Learnable parameters: 258944
+[2026-04-25 22:20:44] [Tip-Adapter-Fusion] [INFO] CoCoOp model loaded successfully
+Loaded 25201 images from datasets/state_farm/train
+Class distribution: {'safe driving': 3825, 'texting right': 2746, 'talking on the phone right': 2291, 'texting left': 2262, 'talking on the phone left': 2383, 'operating the radio': 2262, 'drinking': 2308, 'reaching behind': 2261, 'hair and makeup': 2196, 'talking to passenger': 2667}
+Loaded 4789 images from datasets/state_farm/val
+Class distribution: {'safe driving': 503, 'texting right': 512, 'talking on the phone right': 441, 'texting left': 501, 'talking on the phone left': 465, 'operating the radio': 530, 'drinking': 520, 'reaching behind': 480, 'hair and makeup': 461, 'talking to passenger': 376}
+[2026-04-25 22:20:44] [Tip-Adapter-Fusion] [INFO] Training samples for cache: 25201
+[2026-04-25 22:20:44] [Tip-Adapter-Fusion] [INFO] Validation samples: 4789
+Building cache model from training set...
+Extracting features: 100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 788/788 [00:28<00:00, 27.44it/s]
+Cache built: 3000 samples, feature dim 768
+[2026-04-25 22:21:13] [Tip-Adapter-Fusion] [INFO] Searching best alpha on validation set...
+[2026-04-25 22:21:46] [Tip-Adapter-Fusion] [INFO] Alpha=0.82, Validation Accuracy: 80.60%
+[2026-04-25 22:22:19] [Tip-Adapter-Fusion] [INFO] Alpha=0.83, Validation Accuracy: 80.58%
+[2026-04-25 22:22:52] [Tip-Adapter-Fusion] [INFO] Alpha=0.84, Validation Accuracy: 80.71%
+[2026-04-25 22:23:26] [Tip-Adapter-Fusion] [INFO] Alpha=0.85, Validation Accuracy: 80.79%
+[2026-04-25 22:23:59] [Tip-Adapter-Fusion] [INFO] Alpha=0.86, Validation Accuracy: 80.81%
+[2026-04-25 22:24:32] [Tip-Adapter-Fusion] [INFO] Alpha=0.87, Validation Accuracy: 80.75%
+[2026-04-25 22:25:05] [Tip-Adapter-Fusion] [INFO] Alpha=0.88, Validation Accuracy: 80.75%
+[2026-04-25 22:25:05] [Tip-Adapter-Fusion] [INFO] Best alpha: 0.86, Best validation accuracy: 80.81%
+
+Evaluating on val set...
+Evaluating: 100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 150/150 [00:33<00:00,  4.52it/s]
+
+============================================================
+EVALUATION RESULTS
+============================================================
+
+Overall Accuracy: 80.81%
+Top-5 Accuracy: 97.77%
+F1 Score (Macro): 0.7993
+F1 Score (Weighted): 0.8059
+
+Per-Class Accuracy:
+------------------------------------------------------------
+  safe driving                  :  68.39%
+  texting right                 :  80.27%
+  talking on the phone right    :  89.80%
+  texting left                  :  85.63%
+  talking on the phone left     :  89.68%
+  operating the radio           :  83.02%
+  drinking                      :  90.58%
+  reaching behind               :  85.83%
+  hair and makeup               :  87.42%
+  talking to passenger          :  39.10%
+
+Confusion Matrix:
+------------------------------------------------------------
+[[344   1   0   1   0  66   0   0  41  50]
+ [  7 411   0  80   2  10   0   1   0   1]
+ [  0   1 396   0  43   0   0   1   0   0]
+ [  7  56   0 429   1   5   0   0   0   3]
+ [  3   0   9   3 417   9   0   1  23   0]
+ [ 11   0   0   0   0 440   0   3  32  44]
+ [  1  10   0   1  12   5 471   0  19   1]
+ [ 18   0   0   0   0  24   0 412  11  15]
+ [ 16   1   2   1   8  19   4   0 403   7]
+ [ 93   0   0   2   2  68   0  48  16 147]]
+============================================================
+
+[2026-04-25 22:25:43] [Tip-Adapter-Fusion] [INFO] Final Fusion Validation Accuracy: 80.81%
+[2026-04-25 22:25:43] [Tip-Adapter-Fusion] [INFO] Top-5: 97.77%

@@ -1,0 +1,283 @@
+[2026-04-25 20:08:21] [cocoop_training] [INFO] ============================================================
+[2026-04-25 20:08:21] [cocoop_training] [INFO] CoCoOp Training
+[2026-04-25 20:08:21] [cocoop_training] [INFO] ============================================================
+[2026-04-25 20:08:21] [cocoop_training] [INFO] Device: cuda
+[2026-04-25 20:08:21] [cocoop_training] [INFO] Model: ViT-L/14
+[2026-04-25 20:08:21] [cocoop_training] [INFO] Context length: 8
+[2026-04-25 20:08:21] [cocoop_training] [INFO] MetaNet hidden dim: 128
+[2026-04-25 20:08:21] [cocoop_training] [INFO] Learning rate: 3e-05
+[2026-04-25 20:08:21] [cocoop_training] [INFO] Epochs: 30
+[2026-04-25 20:08:21] [cocoop_training] [INFO] Batch size: 16
+[2026-04-25 20:08:21] [cocoop_training] [INFO] Resume training: False
+[2026-04-25 20:08:21] [cocoop_training] [INFO] Load weights only: False
+[2026-04-25 20:08:36] [cocoop_training] [INFO] WandB initialized
+[2026-04-25 20:08:36] [cocoop_training] [INFO] 
+Loading datasets...
+[2026-04-25 20:08:36] [cocoop_training] [INFO] Training samples: 25201
+[2026-04-25 20:08:36] [cocoop_training] [INFO] Validation samples: 4789
+[2026-04-25 20:08:36] [cocoop_training] [INFO] 
+Creating CoCoOp model...
+[2026-04-25 20:08:48] [cocoop_training] [INFO] Loading CoOp weights from ./outputs/checkpoints/coop_best.pth to initialize static context
+[2026-04-25 20:08:49] [cocoop_training] [INFO] ✓ CoOp context weights loaded successfully
+[2026-04-25 20:08:49] [cocoop_training] [INFO] No existing best model found or resume_training disabled/load_weights_only active, starting with global_best_acc=0.0
+[2026-04-25 20:08:49] [cocoop_training] [INFO] 
+Starting fresh training...
+[2026-04-25 20:08:49] [cocoop_training] [INFO] Model created with 8 context tokens
+[2026-04-25 20:08:49] [cocoop_training] [INFO] Context shape: torch.Size([10, 8, 768])
+[2026-04-25 20:08:49] [cocoop_training] [INFO] Trainable parameters: 258944
+[2026-04-25 20:08:49] [cocoop_training] [INFO] Optimizer: AdamW, lr=3e-05, weight_decay=0.005
+[2026-04-25 20:08:49] [cocoop_training] [INFO] Total epochs: 30
+[2026-04-25 20:08:49] [cocoop_training] [INFO] Warmup epochs: 3
+[2026-04-25 20:08:49] [cocoop_training] [INFO] Starting from epoch: 1
+[2026-04-25 20:08:49] [cocoop_training] [INFO] Using fixed learning rate during warmup, then cosine annealing
+[2026-04-25 20:08:49] [cocoop_training] [INFO] Gradient clipping: 0.5
+[2026-04-25 20:08:49] [cocoop_training] [INFO] 
+============================================================
+[2026-04-25 20:08:49] [cocoop_training] [INFO] Starting Training
+[2026-04-25 20:08:49] [cocoop_training] [INFO] ============================================================
+[2026-04-25 20:08:49] [cocoop_training] [INFO] 
+========================================
+[2026-04-25 20:08:49] [cocoop_training] [INFO] Epoch 1/30
+[2026-04-25 20:08:49] [cocoop_training] [INFO] ========================================
+[2026-04-25 20:08:49] [cocoop_training] [INFO] Learning rate: 0.000030
+[2026-04-25 20:08:49] [cocoop_training] [INFO] Warmup phase: Fixed learning rate
+[2026-04-25 20:11:59] [cocoop_training] [INFO] Train Loss: 1.2236, Train Acc: 64.08%
+[2026-04-25 20:12:22] [cocoop_training] [INFO] Val Loss: 0.8935, Val Acc: 67.63%
+[2026-04-25 20:12:22] [cocoop_training] [INFO] [SUCCESS] New best validation accuracy for this training session
+[2026-04-25 20:12:23] [cocoop_training] [INFO] [SAVED] New global best model saved! Accuracy: 67.63%
+[2026-04-25 20:12:23] [cocoop_training] [INFO] 
+========================================
+[2026-04-25 20:12:23] [cocoop_training] [INFO] Epoch 2/30
+[2026-04-25 20:12:23] [cocoop_training] [INFO] ========================================
+[2026-04-25 20:12:23] [cocoop_training] [INFO] Learning rate: 0.000030
+[2026-04-25 20:12:23] [cocoop_training] [INFO] Warmup phase: Fixed learning rate
+[2026-04-25 20:15:34] [cocoop_training] [INFO] Train Loss: 0.6990, Train Acc: 77.62%
+[2026-04-25 20:15:34] [cocoop_training] [INFO] 
+========================================
+[2026-04-25 20:15:34] [cocoop_training] [INFO] Epoch 3/30
+[2026-04-25 20:15:34] [cocoop_training] [INFO] ========================================
+[2026-04-25 20:15:34] [cocoop_training] [INFO] Learning rate: 0.000030
+[2026-04-25 20:15:34] [cocoop_training] [INFO] Warmup phase: Fixed learning rate
+[2026-04-25 20:18:44] [cocoop_training] [INFO] Train Loss: 0.5302, Train Acc: 84.25%
+[2026-04-25 20:18:44] [cocoop_training] [INFO] 
+========================================
+[2026-04-25 20:18:44] [cocoop_training] [INFO] Epoch 4/30
+[2026-04-25 20:18:44] [cocoop_training] [INFO] ========================================
+[2026-04-25 20:18:44] [cocoop_training] [INFO] Learning rate: 0.000030
+[2026-04-25 20:18:44] [cocoop_training] [INFO] Cosine annealing phase
+[2026-04-25 20:21:54] [cocoop_training] [INFO] Train Loss: 0.4405, Train Acc: 87.30%
+[2026-04-25 20:21:54] [cocoop_training] [INFO] 
+========================================
+[2026-04-25 20:21:54] [cocoop_training] [INFO] Epoch 5/30
+[2026-04-25 20:21:54] [cocoop_training] [INFO] ========================================
+[2026-04-25 20:21:54] [cocoop_training] [INFO] Learning rate: 0.000030
+[2026-04-25 20:21:54] [cocoop_training] [INFO] Cosine annealing phase
+[2026-04-25 20:25:04] [cocoop_training] [INFO] Train Loss: 0.3906, Train Acc: 88.73%
+[2026-04-25 20:25:27] [cocoop_training] [INFO] Val Loss: 0.6806, Val Acc: 79.01%
+[2026-04-25 20:25:27] [cocoop_training] [INFO] [SUCCESS] New best validation accuracy for this training session
+[2026-04-25 20:25:28] [cocoop_training] [INFO] [SAVED] New global best model saved! Accuracy: 79.01%
+[2026-04-25 20:25:28] [cocoop_training] [INFO] 
+========================================
+[2026-04-25 20:25:28] [cocoop_training] [INFO] Epoch 6/30
+[2026-04-25 20:25:28] [cocoop_training] [INFO] ========================================
+[2026-04-25 20:25:28] [cocoop_training] [INFO] Learning rate: 0.000030
+[2026-04-25 20:25:28] [cocoop_training] [INFO] Cosine annealing phase
+[2026-04-25 20:28:39] [cocoop_training] [INFO] Train Loss: 0.3625, Train Acc: 89.69%
+[2026-04-25 20:28:39] [cocoop_training] [INFO] 
+========================================
+[2026-04-25 20:28:39] [cocoop_training] [INFO] Epoch 7/30
+[2026-04-25 20:28:39] [cocoop_training] [INFO] ========================================
+[2026-04-25 20:28:39] [cocoop_training] [INFO] Learning rate: 0.000029
+[2026-04-25 20:28:39] [cocoop_training] [INFO] Cosine annealing phase
+[2026-04-25 20:31:49] [cocoop_training] [INFO] Train Loss: 0.3346, Train Acc: 90.69%
+[2026-04-25 20:31:49] [cocoop_training] [INFO] 
+========================================
+[2026-04-25 20:31:49] [cocoop_training] [INFO] Epoch 8/30
+[2026-04-25 20:31:49] [cocoop_training] [INFO] ========================================
+[2026-04-25 20:31:49] [cocoop_training] [INFO] Learning rate: 0.000028
+[2026-04-25 20:31:49] [cocoop_training] [INFO] Cosine annealing phase
+[2026-04-25 20:34:59] [cocoop_training] [INFO] Train Loss: 0.3158, Train Acc: 91.18%
+[2026-04-25 20:34:59] [cocoop_training] [INFO] 
+========================================
+[2026-04-25 20:34:59] [cocoop_training] [INFO] Epoch 9/30
+[2026-04-25 20:34:59] [cocoop_training] [INFO] ========================================
+[2026-04-25 20:34:59] [cocoop_training] [INFO] Learning rate: 0.000028
+[2026-04-25 20:34:59] [cocoop_training] [INFO] Cosine annealing phase
+[2026-04-25 20:38:09] [cocoop_training] [INFO] Train Loss: 0.2965, Train Acc: 91.75%
+[2026-04-25 20:38:09] [cocoop_training] [INFO] 
+========================================
+[2026-04-25 20:38:09] [cocoop_training] [INFO] Epoch 10/30
+[2026-04-25 20:38:09] [cocoop_training] [INFO] ========================================
+[2026-04-25 20:38:09] [cocoop_training] [INFO] Learning rate: 0.000026
+[2026-04-25 20:38:09] [cocoop_training] [INFO] Cosine annealing phase
+[2026-04-25 20:41:20] [cocoop_training] [INFO] Train Loss: 0.2778, Train Acc: 92.33%
+[2026-04-25 20:41:42] [cocoop_training] [INFO] Val Loss: 0.6920, Val Acc: 79.39%
+[2026-04-25 20:41:42] [cocoop_training] [INFO] [SUCCESS] New best validation accuracy for this training session
+[2026-04-25 20:41:44] [cocoop_training] [INFO] [SAVED] New global best model saved! Accuracy: 79.39%
+[2026-04-25 20:41:44] [cocoop_training] [INFO] Checkpoint saved: outputs/checkpoints/cocoop_epoch_10.pth
+[2026-04-25 20:41:44] [cocoop_training] [INFO] 
+========================================
+[2026-04-25 20:41:44] [cocoop_training] [INFO] Epoch 11/30
+[2026-04-25 20:41:44] [cocoop_training] [INFO] ========================================
+[2026-04-25 20:41:44] [cocoop_training] [INFO] Learning rate: 0.000025
+[2026-04-25 20:41:44] [cocoop_training] [INFO] Cosine annealing phase
+[2026-04-25 20:44:55] [cocoop_training] [INFO] Train Loss: 0.2724, Train Acc: 92.49%
+[2026-04-25 20:44:55] [cocoop_training] [INFO] 
+========================================
+[2026-04-25 20:44:55] [cocoop_training] [INFO] Epoch 12/30
+[2026-04-25 20:44:55] [cocoop_training] [INFO] ========================================
+[2026-04-25 20:44:55] [cocoop_training] [INFO] Learning rate: 0.000024
+[2026-04-25 20:44:55] [cocoop_training] [INFO] Cosine annealing phase
+[2026-04-25 20:48:05] [cocoop_training] [INFO] Train Loss: 0.2646, Train Acc: 92.71%
+[2026-04-25 20:48:05] [cocoop_training] [INFO] 
+========================================
+[2026-04-25 20:48:05] [cocoop_training] [INFO] Epoch 13/30
+[2026-04-25 20:48:05] [cocoop_training] [INFO] ========================================
+[2026-04-25 20:48:05] [cocoop_training] [INFO] Learning rate: 0.000023
+[2026-04-25 20:48:05] [cocoop_training] [INFO] Cosine annealing phase
+[2026-04-25 20:51:15] [cocoop_training] [INFO] Train Loss: 0.2466, Train Acc: 93.41%
+[2026-04-25 20:51:15] [cocoop_training] [INFO] 
+========================================
+[2026-04-25 20:51:15] [cocoop_training] [INFO] Epoch 14/30
+[2026-04-25 20:51:15] [cocoop_training] [INFO] ========================================
+[2026-04-25 20:51:15] [cocoop_training] [INFO] Learning rate: 0.000021
+[2026-04-25 20:51:15] [cocoop_training] [INFO] Cosine annealing phase
+[2026-04-25 20:54:25] [cocoop_training] [INFO] Train Loss: 0.2437, Train Acc: 93.51%
+[2026-04-25 20:54:25] [cocoop_training] [INFO] 
+========================================
+[2026-04-25 20:54:25] [cocoop_training] [INFO] Epoch 15/30
+[2026-04-25 20:54:25] [cocoop_training] [INFO] ========================================
+[2026-04-25 20:54:25] [cocoop_training] [INFO] Learning rate: 0.000019
+[2026-04-25 20:54:25] [cocoop_training] [INFO] Cosine annealing phase
+[2026-04-25 20:57:36] [cocoop_training] [INFO] Train Loss: 0.2335, Train Acc: 93.77%
+[2026-04-25 20:57:58] [cocoop_training] [INFO] Val Loss: 0.6848, Val Acc: 80.33%
+[2026-04-25 20:57:58] [cocoop_training] [INFO] [SUCCESS] New best validation accuracy for this training session
+[2026-04-25 20:58:00] [cocoop_training] [INFO] [SAVED] New global best model saved! Accuracy: 80.33%
+[2026-04-25 20:58:00] [cocoop_training] [INFO] 
+========================================
+[2026-04-25 20:58:00] [cocoop_training] [INFO] Epoch 16/30
+[2026-04-25 20:58:00] [cocoop_training] [INFO] ========================================
+[2026-04-25 20:58:00] [cocoop_training] [INFO] Learning rate: 0.000018
+[2026-04-25 20:58:00] [cocoop_training] [INFO] Cosine annealing phase
+[2026-04-25 21:01:10] [cocoop_training] [INFO] Train Loss: 0.2302, Train Acc: 93.68%
+[2026-04-25 21:01:10] [cocoop_training] [INFO] 
+========================================
+[2026-04-25 21:01:10] [cocoop_training] [INFO] Epoch 17/30
+[2026-04-25 21:01:10] [cocoop_training] [INFO] ========================================
+[2026-04-25 21:01:10] [cocoop_training] [INFO] Learning rate: 0.000016
+[2026-04-25 21:01:10] [cocoop_training] [INFO] Cosine annealing phase
+[2026-04-25 21:04:21] [cocoop_training] [INFO] Train Loss: 0.2190, Train Acc: 94.27%
+[2026-04-25 21:04:21] [cocoop_training] [INFO] 
+========================================
+[2026-04-25 21:04:21] [cocoop_training] [INFO] Epoch 18/30
+[2026-04-25 21:04:21] [cocoop_training] [INFO] ========================================
+[2026-04-25 21:04:21] [cocoop_training] [INFO] Learning rate: 0.000014
+[2026-04-25 21:04:21] [cocoop_training] [INFO] Cosine annealing phase
+[2026-04-25 21:07:31] [cocoop_training] [INFO] Train Loss: 0.2170, Train Acc: 94.13%
+[2026-04-25 21:07:31] [cocoop_training] [INFO] 
+========================================
+[2026-04-25 21:07:31] [cocoop_training] [INFO] Epoch 19/30
+[2026-04-25 21:07:31] [cocoop_training] [INFO] ========================================
+[2026-04-25 21:07:31] [cocoop_training] [INFO] Learning rate: 0.000012
+[2026-04-25 21:07:31] [cocoop_training] [INFO] Cosine annealing phase
+[2026-04-25 21:10:41] [cocoop_training] [INFO] Train Loss: 0.2158, Train Acc: 94.25%
+[2026-04-25 21:10:41] [cocoop_training] [INFO] 
+========================================
+[2026-04-25 21:10:41] [cocoop_training] [INFO] Epoch 20/30
+[2026-04-25 21:10:41] [cocoop_training] [INFO] ========================================
+[2026-04-25 21:10:41] [cocoop_training] [INFO] Learning rate: 0.000011
+[2026-04-25 21:10:41] [cocoop_training] [INFO] Cosine annealing phase
+[2026-04-25 21:13:52] [cocoop_training] [INFO] Train Loss: 0.2109, Train Acc: 94.41%
+[2026-04-25 21:14:14] [cocoop_training] [INFO] Val Loss: 0.7007, Val Acc: 80.27%
+[2026-04-25 21:14:14] [cocoop_training] [INFO] No improvement for 1 epochs (best in this session: 80.33%)
+[2026-04-25 21:14:15] [cocoop_training] [INFO] Checkpoint saved: outputs/checkpoints/cocoop_epoch_20.pth
+[2026-04-25 21:14:15] [cocoop_training] [INFO] 
+========================================
+[2026-04-25 21:14:15] [cocoop_training] [INFO] Epoch 21/30
+[2026-04-25 21:14:15] [cocoop_training] [INFO] ========================================
+[2026-04-25 21:14:15] [cocoop_training] [INFO] Learning rate: 0.000009
+[2026-04-25 21:14:15] [cocoop_training] [INFO] Cosine annealing phase
+[2026-04-25 21:17:26] [cocoop_training] [INFO] Train Loss: 0.2122, Train Acc: 94.40%
+[2026-04-25 21:17:26] [cocoop_training] [INFO] 
+========================================
+[2026-04-25 21:17:26] [cocoop_training] [INFO] Epoch 22/30
+[2026-04-25 21:17:26] [cocoop_training] [INFO] ========================================
+[2026-04-25 21:17:26] [cocoop_training] [INFO] Learning rate: 0.000008
+[2026-04-25 21:17:26] [cocoop_training] [INFO] Cosine annealing phase
+[2026-04-25 21:20:36] [cocoop_training] [INFO] Train Loss: 0.2070, Train Acc: 94.40%
+[2026-04-25 21:20:36] [cocoop_training] [INFO] 
+========================================
+[2026-04-25 21:20:36] [cocoop_training] [INFO] Epoch 23/30
+[2026-04-25 21:20:36] [cocoop_training] [INFO] ========================================
+[2026-04-25 21:20:36] [cocoop_training] [INFO] Learning rate: 0.000006
+[2026-04-25 21:20:36] [cocoop_training] [INFO] Cosine annealing phase
+[2026-04-25 21:23:46] [cocoop_training] [INFO] Train Loss: 0.2027, Train Acc: 94.74%
+[2026-04-25 21:23:46] [cocoop_training] [INFO] 
+========================================
+[2026-04-25 21:23:46] [cocoop_training] [INFO] Epoch 24/30
+[2026-04-25 21:23:46] [cocoop_training] [INFO] ========================================
+[2026-04-25 21:23:46] [cocoop_training] [INFO] Learning rate: 0.000005
+[2026-04-25 21:23:46] [cocoop_training] [INFO] Cosine annealing phase
+[2026-04-25 21:26:57] [cocoop_training] [INFO] Train Loss: 0.1947, Train Acc: 94.94%
+[2026-04-25 21:26:57] [cocoop_training] [INFO] 
+========================================
+[2026-04-25 21:26:57] [cocoop_training] [INFO] Epoch 25/30
+[2026-04-25 21:26:57] [cocoop_training] [INFO] ========================================
+[2026-04-25 21:26:57] [cocoop_training] [INFO] Learning rate: 0.000004
+[2026-04-25 21:26:57] [cocoop_training] [INFO] Cosine annealing phase
+[2026-04-25 21:30:07] [cocoop_training] [INFO] Train Loss: 0.1985, Train Acc: 94.79%
+[2026-04-25 21:30:30] [cocoop_training] [INFO] Val Loss: 0.6799, Val Acc: 80.31%
+[2026-04-25 21:30:30] [cocoop_training] [INFO] No improvement for 2 epochs (best in this session: 80.33%)
+[2026-04-25 21:30:30] [cocoop_training] [INFO] 
+========================================
+[2026-04-25 21:30:30] [cocoop_training] [INFO] Epoch 26/30
+[2026-04-25 21:30:30] [cocoop_training] [INFO] ========================================
+[2026-04-25 21:30:30] [cocoop_training] [INFO] Learning rate: 0.000002
+[2026-04-25 21:30:30] [cocoop_training] [INFO] Cosine annealing phase
+[2026-04-25 21:33:40] [cocoop_training] [INFO] Train Loss: 0.2005, Train Acc: 94.83%
+[2026-04-25 21:33:40] [cocoop_training] [INFO] 
+========================================
+[2026-04-25 21:33:40] [cocoop_training] [INFO] Epoch 27/30
+[2026-04-25 21:33:40] [cocoop_training] [INFO] ========================================
+[2026-04-25 21:33:40] [cocoop_training] [INFO] Learning rate: 0.000002
+[2026-04-25 21:33:40] [cocoop_training] [INFO] Cosine annealing phase
+[2026-04-25 21:36:50] [cocoop_training] [INFO] Train Loss: 0.2024, Train Acc: 94.63%
+[2026-04-25 21:36:50] [cocoop_training] [INFO] 
+========================================
+[2026-04-25 21:36:50] [cocoop_training] [INFO] Epoch 28/30
+[2026-04-25 21:36:50] [cocoop_training] [INFO] ========================================
+[2026-04-25 21:36:50] [cocoop_training] [INFO] Learning rate: 0.000002
+[2026-04-25 21:36:50] [cocoop_training] [INFO] Cosine annealing phase
+[2026-04-25 21:40:00] [cocoop_training] [INFO] Train Loss: 0.2009, Train Acc: 94.66%
+[2026-04-25 21:40:00] [cocoop_training] [INFO] 
+========================================
+[2026-04-25 21:40:00] [cocoop_training] [INFO] Epoch 29/30
+[2026-04-25 21:40:00] [cocoop_training] [INFO] ========================================
+[2026-04-25 21:40:00] [cocoop_training] [INFO] Learning rate: 0.000002
+[2026-04-25 21:40:00] [cocoop_training] [INFO] Cosine annealing phase
+[2026-04-25 21:43:11] [cocoop_training] [INFO] Train Loss: 0.1975, Train Acc: 94.73%
+[2026-04-25 21:43:11] [cocoop_training] [INFO] 
+========================================
+[2026-04-25 21:43:11] [cocoop_training] [INFO] Epoch 30/30
+[2026-04-25 21:43:11] [cocoop_training] [INFO] ========================================
+[2026-04-25 21:43:11] [cocoop_training] [INFO] Learning rate: 0.000002
+[2026-04-25 21:43:11] [cocoop_training] [INFO] Cosine annealing phase
+[2026-04-25 21:46:21] [cocoop_training] [INFO] Train Loss: 0.1958, Train Acc: 94.83%
+[2026-04-25 21:46:44] [cocoop_training] [INFO] Val Loss: 0.6837, Val Acc: 80.52%
+[2026-04-25 21:46:44] [cocoop_training] [INFO] [SUCCESS] New best validation accuracy for this training session
+[2026-04-25 21:46:46] [cocoop_training] [INFO] [SAVED] New global best model saved! Accuracy: 80.52%
+[2026-04-25 21:46:47] [cocoop_training] [INFO] Checkpoint saved: outputs/checkpoints/cocoop_epoch_30.pth
+[2026-04-25 21:46:47] [cocoop_training] [INFO] 
+============================================================
+[2026-04-25 21:46:47] [cocoop_training] [INFO] Final Evaluation
+[2026-04-25 21:46:47] [cocoop_training] [INFO] ============================================================
+[2026-04-25 21:46:47] [cocoop_training] [INFO] Loading best model from: outputs/checkpoints/cocoop_best.pth
+[2026-04-25 21:46:47] [cocoop_training] [INFO] Best model loaded successfully
+[2026-04-25 21:47:17] [cocoop_training] [INFO] 
+Final Validation Accuracy: 80.52%
+[2026-04-25 21:47:17] [cocoop_training] [INFO] Best Validation Accuracy (global): 80.52%
+[2026-04-25 21:47:17] [cocoop_training] [INFO] Training summary saved: outputs/checkpoints/cocoop_training_summary.json
+[2026-04-25 21:47:22] [cocoop_training] [INFO] 
+============================================================
+[2026-04-25 21:47:22] [cocoop_training] [INFO] Training Completed!
+[2026-04-25 21:47:22] [cocoop_training] [INFO] ============================================================

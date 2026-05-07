@@ -1,0 +1,203 @@
+_wandb:
+    value:
+        cli_version: 0.24.2
+        code_path: code/scripts/evaluate_on_test.py
+        e:
+            02mi0cxgx6bq4j8a30eqib2qspktiuvq:
+                codePath: scripts/evaluate_on_test.py
+                codePathLocal: scripts/evaluate_on_test.py
+                cpu_count: 96
+                cpu_count_logical: 192
+                cudaVersion: "13.0"
+                disk:
+                    /:
+                        total: "32212254720"
+                        used: "4955844608"
+                email: bmmbll1881@gmail.com
+                executable: /root/miniconda3/bin/python
+                git:
+                    commit: a289c65e5eba0c55e22bd636de55c83d8acf160f
+                    remote: https://github.com/bmmbll1881-creator/driver-distraction-detection.git
+                gpu: NVIDIA GeForce RTX 4090 D
+                gpu_count: 1
+                gpu_nvidia:
+                    - architecture: Ada
+                      cudaCores: 14592
+                      memoryTotal: "25757220864"
+                      name: NVIDIA GeForce RTX 4090 D
+                      uuid: GPU-c864de37-1606-6893-13b6-7b9830195aa3
+                host: autodl-container-0087418f28-d0296922
+                memory:
+                    total: "1081834999808"
+                os: Linux-5.15.0-94-generic-x86_64-with-glibc2.17
+                program: scripts/evaluate_on_test.py
+                python: CPython 3.8.10
+                root: /root/DriverDistractionCLIP
+                startedAt: "2026-04-25T14:32:11.300556Z"
+                writerId: 02mi0cxgx6bq4j8a30eqib2qspktiuvq
+        m: []
+        python_version: 3.8.10
+        t:
+            "1":
+                - 1
+                - 5
+                - 41
+                - 53
+                - 80
+            "2":
+                - 1
+                - 5
+                - 41
+                - 53
+                - 80
+            "3":
+                - 2
+                - 13
+                - 15
+                - 16
+            "4": 3.8.10
+            "5": 0.24.2
+            "12": 0.24.2
+            "13": linux-x86_64
+        visualize:
+            test/confusion_matrix:
+                panel_config:
+                    fieldSettings:
+                        Actual: Actual
+                        Predicted: Predicted
+                        nPredictions: nPredictions
+                    panelDefId: wandb/confusion_matrix/v1
+                    stringSettings:
+                        title: Confusion Matrix Curve
+                    transform:
+                        name: tableWithLeafColNames
+                    userQuery:
+                        queryFields:
+                            - args:
+                                - name: runSets
+                                  value: ${runSets}
+                              fields:
+                                - fields: []
+                                  name: id
+                                - fields: []
+                                  name: name
+                                - fields: []
+                                  name: _defaultColorIndex
+                                - args:
+                                    - name: tableKey
+                                      value: test/confusion_matrix_table
+                                  fields: []
+                                  name: summaryTable
+                              name: runSets
+                panel_type: Vega2
+clip:
+    value:
+        device: cuda
+        model_name: ViT-L/14
+cocoop:
+    value:
+        batch_size: 16
+        ctx_init: ""
+        epochs: 30
+        learning_rate: 3e-05
+        meta_net_hidden_dim: 128
+        n_ctx: 8
+        warmup_epochs: 3
+        weight_decay: 0.005
+coop:
+    value:
+        batch_size: 16
+        class_specific_context: true
+        ctx_init: ""
+        epochs: 80
+        learning_rate: 0.0001
+        momentum: 0.9
+        n_ctx: 8
+        scheduler: cosine
+        warmup_epochs: 10
+        weight_decay: 0.0008
+data:
+    value:
+        class_names:
+            - safe driving
+            - texting right
+            - talking on the phone right
+            - texting left
+            - talking on the phone left
+            - operating the radio
+            - drinking
+            - reaching behind
+            - hair and makeup
+            - talking to passenger
+        num_classes: 10
+        root_dir: ./datasets/state_farm
+        samples_per_class:
+            train: -1
+            val: -1
+        test_dir: test
+        train_dir: train
+        val_dir: val
+ensemble:
+    value:
+        weights:
+            - 0.85
+            - 0.15
+eval:
+    value:
+        batch_size: 32
+        model_checkpoint: ./outputs/checkpoints/cocoop_best.pth
+        top_k: 5
+inference:
+    value:
+        batch_size: 32
+        device: cuda
+        model_path: ./outputs/checkpoints/cocoop_best.pth
+        output_format: json
+        save_predictions: true
+model:
+    value:
+        checkpoint_path: ./outputs/checkpoints/cocoop_best.pth
+        coop_checkpoint_path: ./outputs/checkpoints/coop_best.pth
+        load_coop_weights: false
+        load_weights_only: false
+        pretrained: true
+        resume_training: true
+output:
+    value:
+        checkpoint_dir: ./outputs/checkpoints
+        figures_dir: ./outputs/figures
+        log_dir: ./outputs/logs
+        predictions_dir: ./outputs/predictions
+        results_dir: ./outputs/results
+prompt:
+    value:
+        template_idx: 0
+        templates:
+            - a photo of a driver {}
+            - 'driver behavior: {}'
+            - 'distracted driving: {}'
+train:
+    value:
+        eval_freq: 5
+        grad_clip: 0.5
+        num_workers: 8
+        patience: 5
+        pin_memory: true
+        print_freq: 10
+        save_freq: 10
+        seed: 42
+wandb:
+    value:
+        enabled: true
+        entity: driver-distraction-detection
+        log_interval: 10
+        notes: CoCoOp training with CoOp context initialization
+        offline_mode: false
+        project: driver-distraction-detection
+        resume: allow
+        save_code: true
+        save_weights_only: false
+        sync_tensorboard: false
+        tags:
+            - cocoop
+            - training

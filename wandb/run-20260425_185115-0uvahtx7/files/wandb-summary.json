@@ -1,0 +1,1 @@
+{"learning_rate":2.630656687635007e-05,"_runtime":1158,"val/accuracy":0,"val/loss":0,"_wandb":{"runtime":1158},"_timestamp":1.777115424713776e+09,"val/top_5_acc":97.30632699937357,"train/accuracy":62.84920634920635,"_step":14,"epoch":57,"val/acc":64.79432031739402,"train/loss":1.5391679067460318}

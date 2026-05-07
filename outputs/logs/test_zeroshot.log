@@ -1,0 +1,8 @@
+[2026-04-25 22:48:24] [Test-ZeroShot] [INFO] Using device: cuda
+[2026-04-25 22:48:24] [Test-ZeroShot] [INFO] Initializing CLIP Zero-Shot model...
+[2026-04-25 22:48:38] [Test-ZeroShot] [INFO] Test samples: 1923
+[2026-04-25 22:48:38] [Test-ZeroShot] [INFO] Running Zero-Shot evaluation...
+[2026-04-25 22:48:44] [Test-ZeroShot] [INFO] CLIP Zero-Shot Test Accuracy: 38.69%
+[2026-04-25 22:48:44] [Test-ZeroShot] [INFO] Test Top-5: 78.52%
+[2026-04-25 22:48:44] [Test-ZeroShot] [INFO] Test F1-macro: 0.2931
+[2026-04-25 22:48:44] [Test-ZeroShot] [INFO] Results saved to outputs/results/zeroshot_results.json

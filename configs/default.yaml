@@ -1,0 +1,119 @@
+# Dataset configuration
+data:
+  root_dir: "./datasets/state_farm"
+  train_dir: "train"
+  val_dir: "val"
+  test_dir: "test"
+  num_classes: 10
+  class_names:
+    - "safe driving"
+    - "texting right"
+    - "talking on the phone right"
+    - "texting left"
+    - "talking on the phone left"
+    - "operating the radio"
+    - "drinking"
+    - "reaching behind"
+    - "hair and makeup"
+    - "talking to passenger"
+
+  # For quick experiments, set samples per class
+  samples_per_class:
+    train: -1   # -1 means full dataset
+    val: -1
+
+# CLIP model configuration
+clip:
+  model_name: "ViT-L/14"  
+  device: "cuda"
+
+# Model checkpoint configuration 
+model:
+  resume_training: true                   # 是否从旧的检查点恢复
+  load_coop_weights: false                    # 是否加载 CoOp 的静态上下文权重
+  coop_checkpoint_path: "./outputs/checkpoints/coop_best.pth"   # CoOp 最佳模型路径
+  load_weights_only: false              # 是否只加载模型权重
+  checkpoint_path: "./outputs/checkpoints/cocoop_best.pth"   # 检查点
+  pretrained: true
+
+# Prompt templates (only for zero-shot baseline)
+prompt:
+  templates:
+    - "a photo of a driver {}"
+    - "driver behavior: {}"
+    - "distracted driving: {}"
+  template_idx: 0
+
+# CoOp configuration (for reference, not used in CoCoOp training)
+coop:
+  n_ctx: 8
+  ctx_init: ""
+  class_specific_context: true
+  learning_rate: 0.0001  
+  weight_decay: 0.0008
+  momentum: 0.9
+  epochs: 80
+  batch_size: 16  
+  warmup_epochs: 10
+  scheduler: "cosine"
+
+# CoCoOp configuration (must have n_ctx = coop.n_ctx for weight loading)
+cocoop:
+  n_ctx: 8                             # 与 CoOp 保持一致
+  ctx_init: ""
+  meta_net_hidden_dim: 128
+  learning_rate: 0.00003              
+  weight_decay: 0.005
+  warmup_epochs: 3
+  epochs: 30
+  batch_size: 16  #和CoOp保持一致
+
+# Training configuration
+train:
+  seed: 42
+  num_workers: 8
+  pin_memory: true
+  print_freq: 10
+  eval_freq: 5
+  save_freq: 10
+  grad_clip: 0.5
+  patience: 5
+
+# Evaluation configuration
+eval:
+  batch_size: 32
+  top_k: 5
+  model_checkpoint: "./outputs/checkpoints/cocoop_best.pth"   # 评估时使用 CoCoOp 最佳模型
+
+# Weights & Biases configuration
+wandb:
+  enabled: true
+  project: "driver-distraction-detection"
+  entity: "driver-distraction-detection"
+  tags: ["cocoop", "training"]
+  notes: "CoCoOp training with CoOp context initialization"
+  offline_mode: false
+  log_interval: 10
+  save_code: true
+  resume: "allow"
+  sync_tensorboard: false
+  save_weights_only: false
+
+# Output paths
+output:
+  checkpoint_dir: "./outputs/checkpoints"
+  log_dir: "./outputs/logs"
+  results_dir: "./outputs/results"
+  figures_dir: "./outputs/figures"
+  predictions_dir: "./outputs/predictions"
+
+# Inference configuration
+inference:
+  model_path: "./outputs/checkpoints/cocoop_best.pth"
+  batch_size: 32
+  device: "cuda"
+  save_predictions: true
+  output_format: "json"
+  
+ensemble:
+  weights: [0.85, 0.15]

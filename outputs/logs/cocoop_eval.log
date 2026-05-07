@@ -1,0 +1,9 @@
+[2026-04-25 22:53:08] [CoCoOp-Eval] [INFO] Using device: cuda
+[2026-04-25 22:53:08] [CoCoOp-Eval] [INFO] Loading CoCoOp model from checkpoint...
+[2026-04-25 22:53:22] [CoCoOp-Eval] [INFO] CoCoOp model loaded successfully
+[2026-04-25 22:53:22] [CoCoOp-Eval] [INFO] Test samples: 1923
+[2026-04-25 22:53:22] [CoCoOp-Eval] [INFO] Evaluating CoCoOp on test set...
+[2026-04-25 22:53:32] [CoCoOp-Eval] [INFO] CoCoOp Test Accuracy: 75.87%
+[2026-04-25 22:53:32] [CoCoOp-Eval] [INFO] Top-5: 97.97%
+[2026-04-25 22:53:32] [CoCoOp-Eval] [INFO] F1-macro: 0.7710
+[2026-04-25 22:53:32] [CoCoOp-Eval] [INFO] Results saved to outputs/results/cocoop_test_results.json

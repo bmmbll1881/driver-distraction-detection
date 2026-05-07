@@ -1,0 +1,49 @@
+[2026-04-25 21:58:08] [Tip-Adapter-Fusion] [INFO] WandB initialized
+[2026-04-25 21:58:08] [Tip-Adapter-Fusion] [INFO] Loading CoCoOp model from checkpoint...
+Loading original CLIP model: ViT-L/14
+Class-specific context randomly initialized
+CoCoOp initialized with 8 context tokens (class-specific context)
+MetaNet hidden dim: 128
+Learnable parameters: 258944
+[2026-04-25 21:58:22] [Tip-Adapter-Fusion] [INFO] CoCoOp model loaded successfully
+Loaded 25201 images from datasets/state_farm/train
+Class distribution: {'safe driving': 3825, 'texting right': 2746, 'talking on the phone right': 2291, 'texting left': 2262, 'talking on the phone left': 2383, 'operating the radio': 2262, 'drinking': 2308, 'reaching behind': 2261, 'hair and makeup': 2196, 'talking to passenger': 2667}
+Loaded 4789 images from datasets/state_farm/val
+Class distribution: {'safe driving': 503, 'texting right': 512, 'talking on the phone right': 441, 'texting left': 501, 'talking on the phone left': 465, 'operating the radio': 530, 'drinking': 520, 'reaching behind': 480, 'hair and makeup': 461, 'talking to passenger': 376}
+[2026-04-25 21:58:22] [Tip-Adapter-Fusion] [INFO] Training samples for cache: 25201
+[2026-04-25 21:58:22] [Tip-Adapter-Fusion] [INFO] Validation samples: 4789
+Building cache model from training set...
+Extracting features: 100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 788/788 [00:28<00:00, 27.54it/s]
+Cache built: 3000 samples, feature dim 768
+[2026-04-25 21:58:51] [Tip-Adapter-Fusion] [INFO] Searching best alpha on validation set...
+[2026-04-25 21:59:24] [Tip-Adapter-Fusion] [INFO] Alpha=0.4, Validation Accuracy: 62.69%
+[2026-04-25 21:59:57] [Tip-Adapter-Fusion] [INFO] Alpha=0.6, Validation Accuracy: 79.49%
+Exception in thread Thread-6:
+Traceback (most recent call last):
+  File "/root/miniconda3/lib/python3.8/threading.py", line 932, in _bootstrap_inner
+    self.run()
+  File "/root/miniconda3/lib/python3.8/threading.py", line 870, in run
+    self._target(*self._args, **self._kwargs)
+  File "/root/miniconda3/lib/python3.8/site-packages/torch/utils/data/_utils/pin_memory.py", line 51, in _pin_memory_loop
+    do_one_step()
+  File "/root/miniconda3/lib/python3.8/site-packages/torch/utils/data/_utils/pin_memory.py", line 28, in do_one_step
+    r = in_queue.get(timeout=MP_STATUS_CHECK_INTERVAL)
+  File "/root/miniconda3/lib/python3.8/multiprocessing/queues.py", line 116, in get
+    return _ForkingPickler.loads(res)
+  File "/root/miniconda3/lib/python3.8/site-packages/torch/multiprocessing/reductions.py", line 307, in rebuild_storage_fd
+    fd = df.detach()
+  File "/root/miniconda3/lib/python3.8/multiprocessing/resource_sharer.py", line 57, in detach
+    with _resource_sharer.get_connection(self._id) as conn:
+  File "/root/miniconda3/lib/python3.8/multiprocessing/resource_sharer.py", line 87, in get_connection
+    c = Client(address, authkey=process.current_process().authkey)
+  File "/root/miniconda3/lib/python3.8/multiprocessing/connection.py", line 502, in Client
+    c = SocketClient(address)
+  File "/root/miniconda3/lib/python3.8/multiprocessing/connection.py", line 630, in SocketClient
+    s.connect(address)
+FileNotFoundError: [Errno 2] No such file or directory
+Traceback (most recent call last):
+  File "scripts/run_tip_adapter.py", line 184, in <module>
+    main()
+  File "scripts/run_tip_adapter.py", line 145, in main
+    correct += (preds == labels).sum().item()
+KeyboardInterrupt

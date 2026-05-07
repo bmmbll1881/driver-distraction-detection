@@ -1,0 +1,17 @@
+[2026-04-25 17:24:24] [clip_baseline] [INFO] ============================================================
+[2026-04-25 17:24:24] [clip_baseline] [INFO] CLIP Zero-Shot Baseline Evaluation
+[2026-04-25 17:24:24] [clip_baseline] [INFO] ============================================================
+[2026-04-25 17:24:24] [clip_baseline] [INFO] Device: cuda
+[2026-04-25 17:24:24] [clip_baseline] [INFO] Model: ViT-L/14
+[2026-04-25 17:27:08] [clip_baseline] [INFO] WandB initialized in online mode
+[2026-04-25 17:27:08] [clip_baseline] [INFO] 
+Loading validation dataset...
+[2026-04-25 17:27:08] [clip_baseline] [INFO] Validation samples: 4789
+[2026-04-25 17:27:08] [clip_baseline] [INFO] 
+Creating CLIP zero-shot model...
+[2026-04-25 17:28:02] [clip_baseline] [INFO] 
+Evaluating with multiple prompt templates...
+[2026-04-25 17:28:37] [clip_baseline] [INFO] 
+Results saved to outputs/logs/results/clip_baseline_results.json
+[2026-04-25 17:28:39] [clip_baseline] [INFO] 
+Evaluation completed!

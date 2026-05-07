@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>分心驾驶行为检测系统</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', Roboto, system-ui;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 30px 20px;
+        }
+        .container { max-width: 1300px; margin: 0 auto; }
+        .header { text-align: center; color: white; margin-bottom: 25px; }
+        .header h1 { font-size: 2.4rem; margin-bottom: 8px; text-shadow: 2px 2px 4px rgba(0,0,0,0.2); }
+        .info-panel {
+            background: rgba(255,255,255,0.95);
+            border-radius: 20px;
+            padding: 15px 25px;
+            margin-bottom: 30px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .model-status { display: flex; gap: 25px; flex-wrap: wrap; }
+        .status-badge {
+            display: inline-block;
+            padding: 6px 14px;
+            border-radius: 30px;
+            font-weight: 600;
+            font-size: 0.85rem;
+            margin-left: 10px;
+        }
+        .status-active { background: #28a745; color: white; }
+        .status-inactive { background: #dc3545; color: white; }
+        .device-info { background: #e9ecef; padding: 6px 14px; border-radius: 30px; font-size: 0.85rem; }
+        .row { display: flex; flex-wrap: wrap; gap: 30px; margin-bottom: 30px; }
+        .card {
+            flex: 1;
+            background: white;
+            border-radius: 28px;
+            overflow: hidden;
+            box-shadow: 0 20px 35px rgba(0,0,0,0.2);
+        }
+        .card-header {
+            background: #f8f9ff;
+            padding: 18px 25px;
+            border-bottom: 2px solid #e9ecef;
+            font-size: 1.4rem;
+            font-weight: 700;
+            color: #2c3e66;
+        }
+        .card-body { padding: 25px; }
+        .upload-area {
+            border: 3px dashed #667eea;
+            border-radius: 20px;
+            padding: 30px 20px;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.2s;
+            background: #fafbff;
+        }
+        .upload-area:hover { border-color: #764ba2; background: #f0f2ff; }
+        .upload-icon { font-size: 48px; margin-bottom: 10px; }
+        .btn-group { margin-top: 20px; display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+        button {
+            padding: 10px 24px;
+            border: none;
+            border-radius: 40px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+        .btn-primary { background: linear-gradient(135deg, #667eea, #764ba2); color: white; }
+        .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 5px 12px rgba(102,126,234,0.4); }
+        .btn-secondary { background: #e9ecef; color: #495057; }
+        .preview-area { margin-top: 25px; display: flex; flex-wrap: wrap; gap: 20px; }
+        .single-img { flex: 1; text-align: center; }
+        .single-img img { max-width: 100%; max-height: 260px; border-radius: 16px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); }
+        .result-box { flex: 2; background: #f8f9ff; border-radius: 20px; padding: 18px; }
+        .result-label { font-weight: 700; margin-bottom: 8px; color: #2c3e66; }
+        .result-value { font-size: 1.6rem; font-weight: 700; color: #667eea; margin-bottom: 10px; }
+        .confidence-bar { background: #e0e0e0; border-radius: 12px; height: 12px; overflow: hidden; margin: 8px 0 15px; }
+        .confidence-fill { background: linear-gradient(90deg, #667eea, #764ba2); width: 0%; height: 100%; }
+        .prob-list { margin-top: 15px; max-height: 220px; overflow-y: auto; }
+        .prob-item { display: flex; justify-content: space-between; font-size: 0.85rem; border-bottom: 1px dashed #d0d7de; padding: 6px 0; }
+
+        /* 批量结果容器样式 */
+        .batch-results-container {
+            margin-top: 20px;
+            max-height: 600px;
+            overflow-y: auto;
+        }
+        .batch-item {
+            background: #ffffff;
+            border: 1px solid #e9ecef;
+            border-radius: 20px;
+            margin-bottom: 20px;
+            padding: 18px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+        .batch-filename {
+            font-weight: 700;
+            margin-bottom: 12px;
+            color: #2c3e66;
+            border-left: 4px solid #667eea;
+            padding-left: 12px;
+            font-size: 0.95rem;
+        }
+        .batch-result-content {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        .batch-img {
+            flex: 1;
+            min-width: 120px;
+            text-align: center;
+        }
+        .batch-img img {
+            max-width: 100%;
+            max-height: 150px;
+            border-radius: 12px;
+            object-fit: contain;
+            background: #f1f3f5;
+        }
+        .batch-result-detail {
+            flex: 3;
+            background: #f8f9ff;
+            border-radius: 20px;
+            padding: 15px;
+        }
+        .batch-confidence-bar {
+            background: #e0e0e0;
+            border-radius: 12px;
+            height: 12px;
+            overflow: hidden;
+            margin: 8px 0 15px;
+        }
+        .batch-prob-list {
+            margin-top: 12px;
+            max-height: 150px;
+            overflow-y: auto;
+        }
+        .batch-prob-item {
+            display: flex;
+            justify-content: space-between;
+            font-size: 0.8rem;
+            border-bottom: 1px dashed #d0d7de;
+            padding: 4px 0;
+        }
+        .loading { display: none; text-align: center; padding: 20px; }
+        .loading.show { display: block; }
+        .spinner { border: 4px solid #f3f3f3; border-top: 4px solid #667eea; border-radius: 50%; width: 40px; height: 40px; animation: spin 1s linear infinite; margin: 0 auto 12px; }
+        @keyframes spin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+        .error, .success { padding: 12px 18px; border-radius: 14px; margin-bottom: 18px; display: none; }
+        .error.show, .success.show { display: block; }
+        .error { background: #fee; color: #c33; border-left: 5px solid #c33; }
+        .success { background: #efe; color: #2c6e2c; border-left: 5px solid #2c6e2c; }
+        .api-info { background: #f1f3f5; border-radius: 18px; padding: 8px 15px; font-size: 0.8rem; }
+        hr { margin: 20px 0; border-color: #e9ecef; }
+        @media (max-width: 800px) { .row { flex-direction: column; } .batch-result-content { flex-direction: column; } }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="header">
+        <h1>🚗 分心驾驶行为检测系统</h1>
+        <p>基于 CoCoOp + Tip-Adapter 融合模型 | 单张/批量检测</p>
+    </div>
+
+    <div class="info-panel" id="infoPanel">
+        <div class="model-status" id="modelStatus">
+            <span>CoCoOp: <span id="cocoopStatus" class="status-badge status-inactive">加载中...</span></span>
+            <span>Tip-Adapter: <span id="tipStatus" class="status-badge status-inactive">加载中...</span></span>
+        </div>
+        <div class="api-info" id="apiHealth">✅ 后端健康: <span id="healthStatus">检查中</span></div>
+    </div>
+
+    <div class="row">
+        <!-- 单张检测 -->
+        <div class="card">
+            <div class="card-header">📸 单张图像检测</div>
+            <div class="card-body">
+                <div class="upload-area" id="singleUploadArea">
+                    <div class="upload-icon">🖼️</div>
+                    <div>点击或拖拽上传图像</div>
+                    <small>支持 JPG, PNG, BMP, GIF</small>
+                </div>
+                <input type="file" id="singleFileInput" accept="image/*" style="display: none;">
+                <div class="btn-group">
+                    <button class="btn-primary" id="selectSingleBtn">选择图像</button>
+                    <button class="btn-secondary" id="clearSingleBtn" style="display: none;">清除</button>
+                </div>
+                <div id="singlePreview" style="display: none;" class="preview-area">
+                    <div class="single-img"><img id="singlePreviewImg" alt="预览"></div>
+                    <div class="result-box" id="singleResultBox">
+                        <div class="result-label">检测结果</div>
+                        <div class="result-value" id="predClass">-</div>
+                        <div class="result-label">置信度</div>
+                        <div id="confidenceValue">-</div>
+                        <div class="confidence-bar"><div class="confidence-fill" id="confidenceFill"></div></div>
+                        <div class="result-label">各类别概率</div>
+                        <div id="probList" class="prob-list"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 批量检测 -->
+        <div class="card">
+            <div class="card-header">📚 批量图像检测 </div>
+            <div class="card-body">
+                <div class="upload-area" id="batchUploadArea">
+                    <div class="upload-icon">🗂️</div>
+                    <div>点击或拖拽上传多张图像</div>
+                    <small>支持多选，每次追加结果</small>
+                </div>
+                <input type="file" id="batchFileInput" accept="image/*" multiple style="display: none;">
+                <div class="btn-group">
+                    <button class="btn-primary" id="selectBatchBtn">选择图像</button>
+                    <button class="btn-secondary" id="clearBatchBtn">清空所有批量结果</button>
+                </div>
+                <div id="batchResultsContainer" class="batch-results-container" style="display: none;"></div>
+            </div>
+        </div>
+    </div>
+
+    <div id="globalLoading" class="loading"><div class="spinner"></div><p>处理中...</p></div>
+    <div id="globalError" class="error"></div>
+    <div id="globalSuccess" class="success"></div>
+    <div style="text-align: center; margin-top: 20px; color: rgba(255,255,255,0.7); font-size: 0.75rem;">
+        接口: /api/predict /api/predict_batch /api/classes /api/model_info /health
+    </div>
+</div>
+
+<script>
+    const API_BASE = '';
+
+    // 单张元素
+    const singleUploadArea = document.getElementById('singleUploadArea');
+    const singleFileInput = document.getElementById('singleFileInput');
+    const selectSingleBtn = document.getElementById('selectSingleBtn');
+    const clearSingleBtn = document.getElementById('clearSingleBtn');
+    const singlePreview = document.getElementById('singlePreview');
+    const singlePreviewImg = document.getElementById('singlePreviewImg');
+    const predClassSpan = document.getElementById('predClass');
+    const confidenceValueSpan = document.getElementById('confidenceValue');
+    const confidenceFillDiv = document.getElementById('confidenceFill');
+    const probListDiv = document.getElementById('probList');
+
+    // 批量元素
+    const batchUploadArea = document.getElementById('batchUploadArea');
+    const batchFileInput = document.getElementById('batchFileInput');
+    const selectBatchBtn = document.getElementById('selectBatchBtn');
+    const clearBatchBtn = document.getElementById('clearBatchBtn');
+    const batchResultsContainer = document.getElementById('batchResultsContainer');
+
+    // 全局UI
+    const globalLoading = document.getElementById('globalLoading');
+    const globalError = document.getElementById('globalError');
+    const globalSuccess = document.getElementById('globalSuccess');
+    const cocoopStatusSpan = document.getElementById('cocoopStatus');
+    const tipStatusSpan = document.getElementById('tipStatus');
+    const deviceInfoSpan = document.getElementById('deviceInfo');
+
+    function showLoading(show) { if (show) globalLoading.classList.add('show'); else globalLoading.classList.remove('show'); }
+    function showError(msg) { globalError.innerText = msg; globalError.classList.add('show'); setTimeout(() => globalError.classList.remove('show'), 5000); }
+    function showSuccess(msg) { globalSuccess.innerText = msg; globalSuccess.classList.add('show'); setTimeout(() => globalSuccess.classList.remove('show'), 3000); }
+
+    async function loadModelInfo() {
+        try {
+            const res = await fetch(`${API_BASE}/api/model_info`);
+            if (res.ok) {
+                const data = await res.json();
+                const models = data.models;
+                cocoopStatusSpan.innerText = models.cocoop ? '✓ 已加载' : '✗ 未加载';
+                cocoopStatusSpan.className = `status-badge ${models.cocoop ? 'status-active' : 'status-inactive'}`;
+                tipStatusSpan.innerText = models.tip_adapter ? '✓ 已加载' : '✗ 未加载';
+                tipStatusSpan.className = `status-badge ${models.tip_adapter ? 'status-active' : 'status-inactive'}`;
+                deviceInfoSpan.innerText = models.device.toUpperCase();
+            }
+        } catch(e) {}
+        try {
+            const healthRes = await fetch(`${API_BASE}/health`);
+            if (healthRes.ok) {
+                const health = await healthRes.json();
+                document.getElementById('healthStatus').innerText = health.status === 'healthy' ? '正常' : '异常';
+                document.getElementById('healthStatus').style.color = '#28a745';
+            } else {
+                document.getElementById('healthStatus').innerText = '不可用';
+            }
+        } catch(e) {
+            document.getElementById('healthStatus').innerText = '连接失败';
+        }
+    }
+
+    // 单张预测
+    async function predictSingle(file) {
+        showLoading(true);
+        const formData = new FormData();
+        formData.append('image', file);
+        try {
+            const resp = await fetch(`${API_BASE}/api/predict`, { method: 'POST', body: formData });
+            if (!resp.ok) throw new Error(await resp.text());
+            const result = await resp.json();
+            if (!result.success) throw new Error(result.error);
+            displaySingleResult(result);
+            showSuccess('检测完成');
+        } catch(err) {
+            showError('单张预测失败: ' + err.message);
+        } finally {
+            showLoading(false);
+        }
+    }
+
+    function displaySingleResult(result) {
+        const pred = result.prediction;
+        predClassSpan.innerText = pred.class;
+        confidenceValueSpan.innerText = `${(pred.confidence * 100).toFixed(1)}%`;
+        confidenceFillDiv.style.width = `${pred.confidence * 100}%`;
+        const probs = result.probabilities;
+        probListDiv.innerHTML = '';
+        const sorted = Object.entries(probs).sort((a,b)=>b[1]-a[1]);
+        for (let [cls, prob] of sorted) {
+            const div = document.createElement('div');
+            div.className = 'prob-item';
+            div.innerHTML = `<span>${cls}</span><span>${(prob*100).toFixed(1)}%</span>`;
+            probListDiv.appendChild(div);
+        }
+        singlePreview.style.display = 'flex';
+        clearSingleBtn.style.display = 'inline-block';
+        selectSingleBtn.style.display = 'none';
+    }
+
+    // 批量预测
+    async function predictBatch(files) {
+        if (files.length === 0) return;
+        showLoading(true);
+        const formData = new FormData();
+        for (let i = 0; i < files.length; i++) formData.append('images', files[i]);
+        try {
+            const resp = await fetch(`${API_BASE}/api/predict_batch`, { method: 'POST', body: formData });
+            if (!resp.ok) throw new Error(await resp.text());
+            const data = await resp.json();
+            if (!data.success) throw new Error(data.error);
+            // 显示容器
+            batchResultsContainer.style.display = 'block';
+            // 为每个结果创建一个独立卡片（样式与单张结果区域一致）
+            for (let i = 0; i < data.results.length; i++) {
+                const item = data.results[i];
+                const batchItemDiv = document.createElement('div');
+                batchItemDiv.className = 'batch-item';
+                // 文件名
+                const filenameDiv = document.createElement('div');
+                filenameDiv.className = 'batch-filename';
+                filenameDiv.innerText = `📄 ${item.filename}`;
+                batchItemDiv.appendChild(filenameDiv);
+                const contentDiv = document.createElement('div');
+                contentDiv.className = 'batch-result-content';
+                // 左侧缩略图
+                const imgDiv = document.createElement('div');
+                imgDiv.className = 'batch-img';
+                imgDiv.innerHTML = `<div style="background:#e9ecef; border-radius:12px; padding:20px;">🖼️ 无预览</div>`;
+                // 右侧结果详情
+                const detailDiv = document.createElement('div');
+                detailDiv.className = 'batch-result-detail';
+                const pred = item.prediction;
+                detailDiv.innerHTML = `
+                    <div class="result-label">检测结果</div>
+                    <div class="result-value">${pred.class}</div>
+                    <div class="result-label">置信度</div>
+                    <div>${(pred.confidence * 100).toFixed(1)}%</div>
+                    <div class="batch-confidence-bar"><div class="confidence-fill" style="width: ${pred.confidence * 100}%"></div></div>
+                    <div class="result-label">各类别概率</div>
+                    <div class="batch-prob-list" id="probs-${Date.now()}-${i}"></div>
+                `;
+                contentDiv.appendChild(imgDiv);
+                contentDiv.appendChild(detailDiv);
+                batchItemDiv.appendChild(contentDiv);
+                batchResultsContainer.appendChild(batchItemDiv);
+                // 填充概率列表
+                const probListDivInner = detailDiv.querySelector('.batch-prob-list');
+                const probs = item.probabilities;
+                const sortedProbs = Object.entries(probs).sort((a,b)=>b[1]-a[1]);
+                for (let [cls, prob] of sortedProbs) {
+                    const probItem = document.createElement('div');
+                    probItem.className = 'batch-prob-item';
+                    probItem.innerHTML = `<span>${cls}</span><span>${(prob*100).toFixed(1)}%</span>`;
+                    probListDivInner.appendChild(probItem);
+                }
+            }
+            showSuccess(`批量检测完成，新增 ${data.results.length} 张结果`);
+        } catch(err) {
+            showError('批量预测失败: ' + err.message);
+        } finally {
+            showLoading(false);
+        }
+    }
+
+    // 批量预测
+    let currentBatchFiles = []; // 存储最近一次批量上传的文件列表及其预览URL
+    function predictBatchWithPreviews(files, previewUrls) {
+        if (files.length === 0) return;
+        showLoading(true);
+        const formData = new FormData();
+        for (let i = 0; i < files.length; i++) formData.append('images', files[i]);
+        fetch(`${API_BASE}/api/predict_batch`, { method: 'POST', body: formData })
+            .then(resp => resp.ok ? resp.json() : Promise.reject())
+            .then(data => {
+                if (!data.success) throw new Error(data.error);
+                batchResultsContainer.style.display = 'block';
+                for (let i = 0; i < data.results.length; i++) {
+                    const item = data.results[i];
+                    const batchItemDiv = document.createElement('div');
+                    batchItemDiv.className = 'batch-item';
+                    const filenameDiv = document.createElement('div');
+                    filenameDiv.className = 'batch-filename';
+                    filenameDiv.innerText = `📄 ${item.filename}`;
+                    batchItemDiv.appendChild(filenameDiv);
+                    const contentDiv = document.createElement('div');
+                    contentDiv.className = 'batch-result-content';
+                    const imgDiv = document.createElement('div');
+                    imgDiv.className = 'batch-img';
+                    if (previewUrls && previewUrls[i]) {
+                        const imgElement = document.createElement('img');
+                        imgElement.src = previewUrls[i];
+                        imgElement.style.maxWidth = '100%';
+                        imgElement.style.maxHeight = '120px';
+                        imgElement.style.borderRadius = '8px';
+                        imgDiv.appendChild(imgElement);
+                    } else {
+                        imgDiv.innerHTML = `<div style="background:#e9ecef; border-radius:12px; padding:20px;">🖼️</div>`;
+                    }
+                    const detailDiv = document.createElement('div');
+                    detailDiv.className = 'batch-result-detail';
+                    const pred = item.prediction;
+                    detailDiv.innerHTML = `
+                        <div class="result-label">检测结果</div>
+                        <div class="result-value">${pred.class}</div>
+                        <div class="result-label">置信度</div>
+                        <div>${(pred.confidence * 100).toFixed(1)}%</div>
+                        <div class="batch-confidence-bar"><div class="confidence-fill" style="width: ${pred.confidence * 100}%"></div></div>
+                        <div class="result-label">各类别概率</div>
+                        <div class="batch-prob-list" id="probs-${Date.now()}-${i}"></div>
+                    `;
+                    contentDiv.appendChild(imgDiv);
+                    contentDiv.appendChild(detailDiv);
+                    batchItemDiv.appendChild(contentDiv);
+                    batchResultsContainer.appendChild(batchItemDiv);
+                    const probListDivInner = detailDiv.querySelector('.batch-prob-list');
+                    const probs = item.probabilities;
+                    const sortedProbs = Object.entries(probs).sort((a,b)=>b[1]-a[1]);
+                    for (let [cls, prob] of sortedProbs) {
+                        const probItem = document.createElement('div');
+                        probItem.className = 'batch-prob-item';
+                        probItem.innerHTML = `<span>${cls}</span><span>${(prob*100).toFixed(1)}%</span>`;
+                        probListDivInner.appendChild(probItem);
+                    }
+                }
+                showSuccess(`批量检测完成，新增 ${data.results.length} 张`);
+            })
+            .catch(err => showError('批量预测失败: ' + err.message))
+            .finally(() => showLoading(false));
+    }
+
+    // 批量上传文件事件（带预览缓存）
+    function handleBatchFiles(files) {
+        if (!files.length) return;
+        const previews = [];
+        const fileArr = Array.from(files);
+        // 为每个文件生成预览URL
+        fileArr.forEach(file => {
+            const url = URL.createObjectURL(file);
+            previews.push(url);
+        });
+        predictBatchWithPreviews(fileArr, previews);
+    }
+
+    // 清空批量结果
+    function clearBatchResults() {
+        batchResultsContainer.innerHTML = '';
+        batchResultsContainer.style.display = 'none';
+        showSuccess('已清空所有批量结果');
+    }
+
+    function clearSingle() {
+        singleFileInput.value = '';
+        singlePreview.style.display = 'none';
+        selectSingleBtn.style.display = 'inline-block';
+        clearSingleBtn.style.display = 'none';
+        predClassSpan.innerText = '-';
+        confidenceValueSpan.innerText = '-';
+        confidenceFillDiv.style.width = '0%';
+        probListDiv.innerHTML = '';
+    }
+
+    // 事件绑定
+    singleUploadArea.addEventListener('click', () => singleFileInput.click());
+    selectSingleBtn.addEventListener('click', () => singleFileInput.click());
+    clearSingleBtn.addEventListener('click', clearSingle);
+    singleFileInput.addEventListener('change', (e) => {
+        if (e.target.files.length) {
+            const file = e.target.files[0];
+            const reader = new FileReader();
+            reader.onload = (ev) => { singlePreviewImg.src = ev.target.result; };
+            reader.readAsDataURL(file);
+            predictSingle(file);
+        }
+    });
+
+    batchUploadArea.addEventListener('click', () => batchFileInput.click());
+    selectBatchBtn.addEventListener('click', () => batchFileInput.click());
+    clearBatchBtn.addEventListener('click', clearBatchResults);
+    batchFileInput.addEventListener('change', (e) => {
+        if (e.target.files.length) handleBatchFiles(e.target.files);
+    });
+
+    // 拖拽事件
+    singleUploadArea.addEventListener('dragover', (e) => { e.preventDefault(); singleUploadArea.style.background = '#e8ebff'; });
+    singleUploadArea.addEventListener('dragleave', () => { singleUploadArea.style.background = '#fafbff'; });
+    singleUploadArea.addEventListener('drop', (e) => {
+        e.preventDefault();
+        singleUploadArea.style.background = '#fafbff';
+        const file = e.dataTransfer.files[0];
+        if (file && file.type.startsWith('image/')) {
+            const reader = new FileReader();
+            reader.onload = (ev) => { singlePreviewImg.src = ev.target.result; };
+            reader.readAsDataURL(file);
+            predictSingle(file);
+        } else showError('请上传图像文件');
+    });
+
+    batchUploadArea.addEventListener('dragover', (e) => { e.preventDefault(); batchUploadArea.style.background = '#e8ebff'; });
+    batchUploadArea.addEventListener('dragleave', () => { batchUploadArea.style.background = '#fafbff'; });
+    batchUploadArea.addEventListener('drop', (e) => {
+        e.preventDefault();
+        batchUploadArea.style.background = '#fafbff';
+        const files = Array.from(e.dataTransfer.files).filter(f => f.type.startsWith('image/'));
+        if (files.length) handleBatchFiles(files);
+        else showError('请上传图像文件');
+    });
+
+    loadModelInfo();
+    setInterval(loadModelInfo, 30000);
+</script>
+</body>
+</html>

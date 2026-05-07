@@ -1,0 +1,4 @@
+[2026-04-25 22:39:23] [CLIP-ZeroShot] [INFO] Using device: cuda
+[2026-04-25 22:39:23] [CLIP-ZeroShot] [INFO] Loading CLIP model: ViT-L/14
+[2026-04-25 22:39:35] [CLIP-ZeroShot] [INFO] Test samples: 1923
+[2026-04-25 22:39:35] [CLIP-ZeroShot] [INFO] Evaluating CLIP zero-shot on test set...

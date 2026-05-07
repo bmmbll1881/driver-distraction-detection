@@ -1,0 +1,151 @@
+[2026-04-25 17:27:08] [clip_baseline] [INFO] WandB initialized in online mode
+[2026-04-25 17:27:08] [clip_baseline] [INFO]
+Loading validation dataset...
+Loaded 4789 images from datasets/state_farm/val
+Class distribution: {'safe driving': 503, 'texting right': 512, 'talking on the phone right': 441, 'texting left': 501, 'talking on the phone left': 465, 'operating the radio': 530, 'drinking': 520, 'reaching behind': 480, 'hair and makeup': 461, 'talking to passenger': 376}
+[2026-04-25 17:27:08] [clip_baseline] [INFO] Validation samples: 4789
+[2026-04-25 17:27:08] [clip_baseline] [INFO]
+Creating CLIP zero-shot model...
+Loading CLIP model: ViT-L/14
+100%|███████████████████████████████████████| 890M/890M [00:40<00:00, 22.9MiB/s]
+[2026-04-25 17:28:02] [clip_baseline] [INFO]
+Evaluating with multiple prompt templates...
+
+============================================================
+Evaluating with template: 'a photo of a driver {}'
+============================================================
+
+Evaluating on test set...
+Evaluating: 100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 150/150 [00:11<00:00, 12.51it/s]
+
+============================================================
+EVALUATION RESULTS
+============================================================
+
+Overall Accuracy: 27.06%
+Top-5 Accuracy: 78.83%
+F1 Score (Macro): 0.2148
+F1 Score (Weighted): 0.2178
+
+Per-Class Accuracy:
+------------------------------------------------------------
+  safe driving                  :  33.80%
+  texting right                 :   9.57%
+  talking on the phone right    :  25.85%
+  texting left                  :  84.23%
+  talking on the phone left     :   1.29%
+  operating the radio           :   0.94%
+  drinking                      :  59.04%
+  reaching behind               :   0.00%
+  hair and makeup               :   0.22%
+  talking to passenger          :  59.04%
+
+Confusion Matrix:
+------------------------------------------------------------
+[[170   0   0  97   0   0   1   0   0 235]
+ [  5  49   0 448   0   0   0   0   0  10]
+ [  0   0 114 211  31   0   0   0   0  85]
+ [  0  62   0 422   0   1   0   0   0  16]
+ [  3   4  60 107   6   0   2   0   0 283]
+ [143   0   0  60   0   5  16   0   0 306]
+ [  3   0   1  50   0   1 307   0   0 158]
+ [203   0   0  39   0   2   7   0   0 229]
+ [ 45   0   1  98   2   9  27   0   1 278]
+ [104   0   0  19   0   0  31   0   0 222]]
+============================================================
+
+
+============================================================
+Evaluating with template: 'driver behavior: {}'
+============================================================
+
+Evaluating on test set...
+Evaluating: 100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 150/150 [00:11<00:00, 12.90it/s]
+
+============================================================
+EVALUATION RESULTS
+============================================================
+
+Overall Accuracy: 27.71%
+Top-5 Accuracy: 65.80%
+F1 Score (Macro): 0.1877
+F1 Score (Weighted): 0.1929
+
+Per-Class Accuracy:
+------------------------------------------------------------
+  safe driving                  :  77.14%
+  texting right                 :  94.14%
+  talking on the phone right    :  47.39%
+  texting left                  :   0.40%
+  talking on the phone left     :  21.72%
+  operating the radio           :   0.00%
+  drinking                      :  24.81%
+  reaching behind               :   0.00%
+  hair and makeup               :   3.04%
+  talking to passenger          :   0.53%
+
+Confusion Matrix:
+------------------------------------------------------------
+[[388  44  43   1  27   0   0   0   0   0]
+ [  7 482   3   0  20   0   0   0   0   0]
+ [  0   4 209   0 228   0   0   0   0   0]
+ [ 10 455  13   2  21   0   0   0   0   0]
+ [ 22  40 301   0 101   0   0   0   0   1]
+ [381  55  83   0   8   0   1   0   0   2]
+ [210  31  35   1 110   0 129   0   0   4]
+ [422   7   8   3  26   0   9   0   0   5]
+ [281   5  42   0 117   0   0   0  14   2]
+ [288  25  31   0  25   0   5   0   0   2]]
+============================================================
+
+
+============================================================
+Evaluating with template: 'distracted driving: {}'
+============================================================
+
+Evaluating on test set...
+Evaluating: 100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 150/150 [00:11<00:00, 12.96it/s]
+
+============================================================
+EVALUATION RESULTS
+============================================================
+
+Overall Accuracy: 19.21%
+Top-5 Accuracy: 65.84%
+F1 Score (Macro): 0.1724
+F1 Score (Weighted): 0.1746
+
+Per-Class Accuracy:
+------------------------------------------------------------
+  safe driving                  :  22.66%
+  texting right                 :  39.45%
+  talking on the phone right    :  30.61%
+  texting left                  :   0.00%
+  talking on the phone left     :  40.00%
+  operating the radio           :   9.62%
+  drinking                      :  20.38%
+  reaching behind               :   0.42%
+  hair and makeup               :   1.74%
+  talking to passenger          :  30.85%
+
+Confusion Matrix:
+------------------------------------------------------------
+[[114   5 194   0  25  22   0   1   0 142]
+ [  2 202  72   0 164  50   0   0   0  22]
+ [  0   1 135   0 305   0   0   0   0   0]
+ [  5 242  43   0 198   9   0   0   0   4]
+ [  0   8 266   0 186   0   0   0   0   5]
+ [ 50  24 146   0  62  51   0   0   0 197]
+ [  1   7  80   0 209  33 106   0   0  84]
+ [ 58  10  42   0  89  65   4   2   0 210]
+ [ 15   8  93   0 281  14   0   0   8  42]
+ [ 43  17 119   0  50  26   5   0   0 116]]
+============================================================
+
+
+============================================================
+Best template: 'driver behavior: {}' (Accuracy: 27.71%)
+============================================================
+
+[2026-04-25 17:28:37] [clip_baseline] [INFO]
+Results saved to outputs/logs/results/clip_baseline_results.json

@@ -1,0 +1,40 @@
+{
+  "os": "Linux-5.15.0-94-generic-x86_64-with-glibc2.17",
+  "python": "CPython 3.8.10",
+  "startedAt": "2026-04-25T14:32:11.300556Z",
+  "program": "scripts/evaluate_on_test.py",
+  "codePath": "scripts/evaluate_on_test.py",
+  "codePathLocal": "scripts/evaluate_on_test.py",
+  "git": {
+    "remote": "https://github.com/bmmbll1881-creator/driver-distraction-detection.git",
+    "commit": "a289c65e5eba0c55e22bd636de55c83d8acf160f"
+  },
+  "email": "bmmbll1881@gmail.com",
+  "root": "/root/DriverDistractionCLIP",
+  "host": "autodl-container-0087418f28-d0296922",
+  "executable": "/root/miniconda3/bin/python",
+  "cpu_count": 96,
+  "cpu_count_logical": 192,
+  "gpu": "NVIDIA GeForce RTX 4090 D",
+  "gpu_count": 1,
+  "disk": {
+    "/": {
+      "total": "32212254720",
+      "used": "4955844608"
+    }
+  },
+  "memory": {
+    "total": "1081834999808"
+  },
+  "gpu_nvidia": [
+    {
+      "name": "NVIDIA GeForce RTX 4090 D",
+      "memoryTotal": "25757220864",
+      "cudaCores": 14592,
+      "architecture": "Ada",
+      "uuid": "GPU-c864de37-1606-6893-13b6-7b9830195aa3"
+    }
+  ],
+  "cudaVersion": "13.0",
+  "writerId": "02mi0cxgx6bq4j8a30eqib2qspktiuvq"
+}
